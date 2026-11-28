@@ -1,14 +1,14 @@
 {
- "generated_aest": "2026-11-29T05:49+10:00",
+ "generated_aest": "2026-11-29T06:46+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 57.6,
+   "span_days": 57.7,
    "base": 0.98,
-   "level": 1.0,
+   "level": 1.02,
    "kind": "none",
    "phase": null,
    "day": null
@@ -41,7 +41,7 @@
    "onset_aest": "2026-11-24 15:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.6
+   "day": 4.7
   },
   "burpengary-creek": {
    "gauge": "540242",
@@ -116,7 +116,7 @@
    "onset_aest": "2026-10-23 14:20",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 36.6
+   "day": 36.7
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -131,7 +131,7 @@
    "onset_aest": "2026-11-25 05:30",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.0
+   "day": 4.1
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -161,7 +161,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 34.8
+   "day": 34.9
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -176,7 +176,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 37.9
+   "day": 38.0
   },
   "mary-river": {
    "gauge": "540686",
@@ -202,7 +202,7 @@
    "onset_aest": "2026-11-16 15:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 12.6
+   "day": 12.7
   },
   "noosa-river": {
    "gauge": "540774",
@@ -232,7 +232,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 23.7
+   "day": 23.8
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -247,7 +247,7 @@
    "onset_aest": "2026-11-16 17:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 12.5
+   "day": 12.6
   },
   "saltwater-creek": {
    "gauge": "540741",
@@ -262,7 +262,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 13.3
+   "day": 13.4
   }
  },
  "alerts": []

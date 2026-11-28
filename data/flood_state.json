@@ -1,14 +1,14 @@
 {
- "generated_aest": "2026-11-29T08:44+10:00",
+ "generated_aest": "2026-11-29T09:42+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 57.7,
+   "span_days": 57.8,
    "base": 0.98,
-   "level": 1.03,
+   "level": 1.04,
    "kind": "none",
    "phase": null,
    "day": null
@@ -26,7 +26,7 @@
    "onset_aest": "2026-10-25 08:27",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 35.0
+   "day": 35.1
   },
   "burnett-river": {
    "gauge": "539153",
@@ -41,7 +41,7 @@
    "onset_aest": "2026-11-24 15:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.7
+   "day": 4.8
   },
   "burpengary-creek": {
    "gauge": "540242",
@@ -131,7 +131,7 @@
    "onset_aest": "2026-11-25 05:30",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.1
+   "day": 4.2
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -161,7 +161,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 34.9
+   "day": 35.0
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -176,7 +176,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 38.0
+   "day": 38.1
   },
   "mary-river": {
    "gauge": "540686",
@@ -202,7 +202,7 @@
    "onset_aest": "2026-11-16 15:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 12.7
+   "day": 12.8
   },
   "noosa-river": {
    "gauge": "540774",
@@ -217,7 +217,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 12.5
+   "day": 12.6
   },
   "pine-river": {
    "gauge": "540412",
@@ -262,7 +262,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 13.4
+   "day": 13.5
   }
  },
  "alerts": []

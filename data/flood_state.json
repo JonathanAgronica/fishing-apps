@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-11-29T14:43+10:00",
+ "generated_aest": "2026-11-29T15:46+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -8,7 +8,7 @@
    "known": true,
    "span_days": 58.0,
    "base": 0.98,
-   "level": 1.02,
+   "level": 1.01,
    "kind": "none",
    "phase": null,
    "day": null
@@ -52,7 +52,7 @@
    "onset_aest": "2026-11-27 13:34",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.0
+   "day": 2.1
   },
   "burrum-river": {
    "gauge": "040907",
@@ -67,7 +67,7 @@
    "onset_aest": "2026-11-12 11:27",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 17.1
+   "day": 17.2
   },
   "cabbage-tree-creek": {
    "gauge": "540122",
@@ -82,7 +82,7 @@
    "onset_aest": "2026-11-29 09:07",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 0.2
+   "day": 0.3
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -112,7 +112,7 @@
    "onset_aest": "2026-10-23 14:20",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 37.0
+   "day": 37.1
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -138,7 +138,7 @@
    "onset_aest": "2026-11-27 06:31",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.3
+   "day": 2.4
   },
   "kolan-river": {
    "gauge": "539205",

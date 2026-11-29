@@ -1,14 +1,14 @@
 {
- "generated_aest": "2026-11-29T17:42+10:00",
+ "generated_aest": "2026-11-29T18:48+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 58.1,
+   "span_days": 58.2,
    "base": 0.98,
-   "level": 1.0,
+   "level": 0.99,
    "kind": "none",
    "phase": null,
    "day": null
@@ -58,7 +58,7 @@
    "gauge": "040907",
    "gauge_name": "Burrum River at Howard",
    "known": true,
-   "span_days": 57.2,
+   "span_days": 57.3,
    "base": 4.91,
    "level": 4.86,
    "kind": "light",
@@ -73,9 +73,9 @@
    "gauge": "540122",
    "gauge_name": "Cabbage Tree Creek at Zillmere (Pineapple St)",
    "known": true,
-   "span_days": 57.3,
+   "span_days": 57.4,
    "base": 9.22,
-   "level": 9.6,
+   "level": 9.52,
    "kind": "light",
    "peak": 10.0,
    "peak_aest": "2026-11-29 10:00",
@@ -88,7 +88,7 @@
    "gauge": "540357",
    "gauge_name": "Caboolture River at Upper Caboolture (Hausman Lane)",
    "known": true,
-   "span_days": 57.3,
+   "span_days": 57.4,
    "base": 0.74,
    "level": 0.92,
    "kind": "light",
@@ -103,7 +103,7 @@
    "gauge": "539060",
    "gauge_name": "Elliott River at Dr Mays Crossing",
    "known": true,
-   "span_days": 57.2,
+   "span_days": 57.3,
    "base": 1.06,
    "level": 0.94,
    "kind": "light",
@@ -112,7 +112,7 @@
    "onset_aest": "2026-10-23 14:20",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 37.1
+   "day": 37.2
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -131,7 +131,7 @@
    "known": true,
    "span_days": 56.7,
    "base": 7.35,
-   "level": 7.51,
+   "level": 7.49,
    "kind": "light",
    "peak": 7.75,
    "peak_aest": "2026-11-29 11:50",
@@ -153,7 +153,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 35.3
+   "day": 35.4
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -168,13 +168,13 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 38.4
+   "day": 38.5
   },
   "mary-river": {
    "gauge": "540686",
    "gauge_name": "Mary River at Owanyilla",
    "known": true,
-   "span_days": 57.2,
+   "span_days": 57.3,
    "base": 2.1,
    "level": 2.0,
    "kind": "none",
@@ -185,22 +185,22 @@
    "gauge": "540345",
    "gauge_name": "Mooloolah River at Mooloolah",
    "known": true,
-   "span_days": 57.2,
+   "span_days": 57.3,
    "base": 0.4,
-   "level": 0.46,
+   "level": 0.45,
    "kind": "light",
    "peak": 0.95,
    "peak_aest": "2026-11-17 02:00",
    "onset_aest": "2026-11-16 15:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 13.1
+   "day": 13.2
   },
   "noosa-river": {
    "gauge": "540774",
    "gauge_name": "Kin Kin Creek at Wahpunga Lane",
    "known": true,
-   "span_days": 57.1,
+   "span_days": 57.2,
    "base": 0.05,
    "level": 0.05,
    "kind": "light",
@@ -209,7 +209,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 12.9
+   "day": 13.0
   },
   "pine-river": {
    "gauge": "540412",
@@ -224,7 +224,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 24.2
+   "day": 24.3
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -239,13 +239,13 @@
    "onset_aest": "2026-11-16 17:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 13.0
+   "day": 13.1
   },
   "saltwater-creek": {
    "gauge": "540741",
    "gauge_name": "Saltwater Creek at Deception Bay (Major St)",
    "known": true,
-   "span_days": 57.1,
+   "span_days": 57.2,
    "base": 0.25,
    "level": 0.45,
    "kind": "light",
@@ -254,7 +254,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 13.8
+   "day": 13.9
   }
  },
  "alerts": []

@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-11-30T06:46+10:00",
+ "generated_aest": "2026-11-30T07:41+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -26,7 +26,7 @@
    "onset_aest": "2026-10-25 08:27",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 35.9
+   "day": 36.0
   },
   "burnett-river": {
    "gauge": "539153",
@@ -52,7 +52,7 @@
    "onset_aest": "2026-11-27 13:34",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.7
+   "day": 2.8
   },
   "burrum-river": {
    "gauge": "040907",
@@ -97,7 +97,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.8
+   "day": 2.9
   },
   "elliott-river": {
    "gauge": "539060",
@@ -209,7 +209,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 13.4
+   "day": 13.5
   },
   "pine-river": {
    "gauge": "540412",

@@ -1,12 +1,12 @@
 {
- "generated_aest": "2026-12-04T06:42+10:00",
+ "generated_aest": "2026-12-04T07:40+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 62.6,
+   "span_days": 62.7,
    "base": 0.97,
    "level": 1.0,
    "kind": "none",
@@ -26,7 +26,7 @@
    "onset_aest": "2026-10-25 08:27",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 39.9
+   "day": 40.0
   },
   "burnett-river": {
    "gauge": "539153",
@@ -52,7 +52,7 @@
    "onset_aest": "2026-11-27 13:34",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 6.7
+   "day": 6.8
   },
   "burrum-river": {
    "gauge": "040907",
@@ -67,7 +67,7 @@
    "onset_aest": "2026-11-12 11:14",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 21.8
+   "day": 21.9
   },
   "cabbage-tree-creek": {
    "gauge": "540122",
@@ -97,7 +97,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 6.8
+   "day": 6.9
   },
   "elliott-river": {
    "gauge": "539060",
@@ -153,7 +153,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 39.8
+   "day": 39.9
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -209,7 +209,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 17.4
+   "day": 17.5
   },
   "pine-river": {
    "gauge": "540412",
@@ -254,7 +254,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 18.3
+   "day": 18.4
   }
  },
  "alerts": []

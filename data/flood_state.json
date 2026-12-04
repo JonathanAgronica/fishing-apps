@@ -1,14 +1,14 @@
 {
- "generated_aest": "2026-12-04T12:49+10:00",
+ "generated_aest": "2026-12-04T13:42+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 62.9,
+   "span_days": 63.0,
    "base": 0.97,
-   "level": 1.0,
+   "level": 0.99,
    "kind": "none",
    "phase": null,
    "day": null
@@ -112,7 +112,7 @@
    "onset_aest": "2026-12-01 17:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.8
+   "day": 2.9
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -224,7 +224,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 29.0
+   "day": 29.1
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -239,7 +239,7 @@
    "onset_aest": "2026-11-16 17:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 17.8
+   "day": 17.9
   },
   "saltwater-creek": {
    "gauge": "540741",

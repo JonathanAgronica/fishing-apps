@@ -39,6 +39,17 @@ the `cal` column of `data/baffle_adj.json`: in that hour or the 24 h before it, 
 in 12 h, or |Bundaberg 25 h mean residual| > 0.04 m. The script prints proposed node values next to the app's; it never
 edits the app.
 
+## Hot bite (phone-only) — `src/hotbite/`
+Tag a session as a "hot bite" (Catch log tab: ☆ on a logged session, or *Add a hot session* for a past one). The app snapshots the
+conditions — run-in age at each km (travelling tide wave), moon transit, days since the last fresh/flood (Mimdale + the app's own
+flood-cycle state), 72 h pressure span, springs/neaps, sun altitude, wind — and flags Bite-times windows that match (🔥 badge, "hot-bite
+match times" list, small nudge: max +7 points × confidence ½/¾/1 for 1 / 2–4 / 5+ tagged sessions).
+Match = 0.75·D + 0.25·R, where D = tide stage / moon / light (change hour to hour) and R = fresh, flood, pressure, springs, wind
+(slow regime); a badge needs m ≥ 0.8 and the tide stage must match. **Storage: `localStorage['mj_hotbite']` only** — never part of a
+catch-log session, the shared-catches relay, CSV export or this repo; spot names are whatever the phone's own spots file calls them.
+Interim global tweak (`build_patches.py`): rising water at the km (km-specific extremes) **and** the moon within ~1 h of overhead eases the
+bright-sun light penalty by up to 20% of its gap to full light (≈ +4–6 points in full sun; nothing at night/twilight).
+
 ## Build
 ```
 python3 src/build.py       # writes index.html, sw.js, manifest, data/systems ... into the repo root (new build id)

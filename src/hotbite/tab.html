@@ -1,0 +1,15 @@
+<section class="card" id="hbCard">
+  <h2>🔥 Hot bite patterns <span class="mut" id="hbCount"></span></h2>
+  <p class="mut" style="margin:0 0 6px">When the jacks are firing, tag it. The app snapshots the conditions (tide stage up the creek, moon, days since the last fresh, pressure, springs/neaps, light, wind) and then flags matching windows in <b>Bite times</b>. <b>Stays on this phone only</b> — never shared, never sent anywhere.</p>
+  <div class="mut" id="hbSum"></div>
+  <div class="row" style="margin-top:8px"><button class="pri" id="hbAdd">➕ Add a hot session</button></div>
+  <div id="hbForm" hidden class="hbform">
+    <div class="row"><label class="mut">Start <input type="datetime-local" id="hbS0" step="60"></label><label class="mut">End <input type="datetime-local" id="hbS1" step="60"></label></div>
+    <div class="row" style="margin-top:6px"><label class="mut" style="flex:1 1 200px">From spot <select id="hbFrom" style="width:100%"></select></label><label class="mut" style="flex:1 1 200px">To spot <select id="hbTo" style="width:100%"></select></label></div>
+    <div class="mut" style="margin-top:4px">Spots come from your own spots list. For one spot, pick it in both boxes.</div>
+    <div class="row" style="margin-top:6px"><input type="text" id="hbNote" placeholder="Note (optional, stays on this phone)"></div>
+    <div class="row" style="margin-top:8px"><button class="pri" id="hbSave">🔥 Save hot session</button><button id="hbCancel">Cancel</button></div>
+  </div>
+  <div class="mut" id="hbMsg" style="margin-top:6px"></div>
+  <div id="hbList"></div>
+</section>

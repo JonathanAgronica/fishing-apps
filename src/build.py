@@ -285,6 +285,7 @@ bt_ui=patch(bt_ui,"  drawChart(P,t0,t1,o);\n","  drawChart(P,t0,t1,o);if(window.
 exec(open(f'{SRC}/sides/build_patches.py').read())
 exec(open(f'{SRC}/lure/build_patches.py').read())
 exec(open(f'{SRC}/adj/build_patches.py').read())
+exec(open(f'{SRC}/hotbite/build_patches.py').read())
 DC_JS=open(f'{SRC}/declutter/dc.js').read();DC_CSS=open(f'{SRC}/declutter/dc.css').read()
 # ---------- namespace IDs ----------
 def ids(html): return set(re.findall(r'\bid="([A-Za-z0-9_-]+)"',html))
@@ -310,6 +311,10 @@ M_CSS=open(f'{SRC}/map/tab.css').read();M_HTML=open(f'{SRC}/map/tab.html').read(
 C_SCHEMA=json.load(open(f'{SRC}/catchlog/schema.json'))
 C_CSS=open(f'{SRC}/catchlog/tab.css').read();C_HTML=open(f'{SRC}/catchlog/tab.html').read()
 C_JS=open(f'{SRC}/catchlog/tab.js').read();assert '/*SCHEMA*/null' in C_JS;C_JS=C_JS.replace('/*SCHEMA*/null',json.dumps(C_SCHEMA,ensure_ascii=False,separators=(',',':')))
+# hot bite (phone-only): card in the Catch log tab + a 🔥/☆ tag button on every logged session (separate localStorage key; the session record is untouched)
+C_HTML=patch(C_HTML,'<section class="card" id="cFormCard" hidden>',HOT_HTML+'\n<section class="card" id="cFormCard" hidden>')
+C_CSS+=HOT_CSS
+C_JS=patch(C_JS,'<button class="sm" data-rm="${s.id}">🗑</button></div></div>`;}).join(\'\');','<button class="sm" data-hot="${s.id}" title="Hot bite? Tag this session (phone only)">${window.FTHot&&FTHot.hasSid(s.id)?\'🔥\':\'☆\'}</button><button class="sm" data-rm="${s.id}">🗑</button></div></div>`;}).join(\'\');\n  $(\'cList\').querySelectorAll(\'[data-hot]\').forEach(b=>b.onclick=()=>{if(FT.hot)FT.hot.tagSession(byId(b.dataset.hot),b);});')
 G_CSS=open(f'{SRC}/gauges/tab.css').read();G_HTML=open(f'{SRC}/gauges/tab.html').read();G_JS=open(f'{SRC}/gauges/tab.js').read()
 GSP_JS=open(f'{SRC}/gauges/gspots.js').read()
 GS_JS=open(f'{SRC}/gauges/gen.js').read()
@@ -444,6 +449,7 @@ BODY=f'''<main>
 <script id="bt-runin">{RUNIN_JS}</script>
 <script id="bt-sides">{SIDES_JS}</script>
 <script id="ft-lure">{LURE_CORE}</script>
+<script id="ft-hot">{HOT_CORE}</script>
 <script id="ft-engine">{ENGINE_JS}</script>
 <script id="ft-calc">{CALC_JS}</script>
 <script type="text/ft-deferred" id="ft-sysui">{SYSUI_JS}</script>
@@ -456,6 +462,7 @@ BODY=f'''<main>
 <script type="text/ft-deferred">if(!window.BT.generic){{{G_JS}}}</script>
 <script type="text/ft-deferred">{GS_JS}</script>
 <script type="text/ft-deferred">{C_JS}</script>
+<script type="text/ft-deferred" id="ft-hotui">{HOT_UI}</script>
 <script type="text/ft-deferred">{M_JS}</script>
 <script type="text/ft-deferred">{CAL_JS}</script>
 <script type="text/ft-deferred">{PLAN_JS}</script>

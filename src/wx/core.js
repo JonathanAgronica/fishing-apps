@@ -23,7 +23,8 @@ function makeWxFn(tt,h){const has=k=>Array.isArray(h[k])&&h[k].some(v=>v!=null);
     let best=0,bk=0;for(let k=0;k<=6;k++){const s=spAt(t+k*1800e3)*(1-0.05*k);if(s>best){best=s;bk=k/2;}}
     const tp=t+bk*3600e3;let stormAhead6=false;for(let k=1;k<=6;k++)if(THUNDER(codeAt(t+k*3600e3)))stormAhead6=true;
     const cl=v=>v==null?null:Math.max(0,v);
-    return{p,dp3:p!=null&&p3!=null?p-p3:null,wind:cl(wind),gust:cl(G(t)),cloud:C(t)==null?null:clamp(C(t)/100)*100,rain:rainAt(t),rh:RH(t),temp:T(t),code:codeAt(t),pp:PP(t)==null?null:clamp(PP(t)/100)*100,
+    let pmn=null,pmx=null;if(p!=null)for(let k=0;k<=72;k+=6){const v=P(t-k*3600e3);if(v!=null){if(pmn==null||v<pmn)pmn=v;if(pmx==null||v>pmx)pmx=v;}}
+    return{p,pmn,pmx,dp3:p!=null&&p3!=null?p-p3:null,wind:cl(wind),gust:cl(G(t)),cloud:C(t)==null?null:clamp(C(t)/100)*100,rain:rainAt(t),rh:RH(t),temp:T(t),code:codeAt(t),pp:PP(t)==null?null:clamp(PP(t)/100)*100,
       cape:cl(CAPE(t)),li:LI(t),storm:{v:best,inH:bk,cape:cl(CAPE(tp)),li:LI(tp),pp:PP(tp),code:codeAt(tp)},stormAhead:stormAhead6};};}
 function weatherFactor(w,fr){ // w from makeWxFn (older {p,dp3,wind,rain,cloud,rh,temp,code} objects also work); fr = fresh-flow {adj,note}
   const notes=[];let v=0.5;const o={dz:0,storm:0,lightning:false,heavy:false,windy:false};

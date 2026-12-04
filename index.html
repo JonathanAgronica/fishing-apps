@@ -6,13 +6,13 @@
 <meta name="theme-color" content="#0b3b3a">
 <title>Mac's Jacks — mangrove jack bite times &amp; Baffle Creek tides</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png?v=202611051027"><link rel="icon" type="image/png" sizes="16x16" href="icons/icon-16.png?v=202611051027"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=202611051027">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png?v=202611051027">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png?v=202612050950"><link rel="icon" type="image/png" sizes="16x16" href="icons/icon-16.png?v=202612050950"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=202612050950">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png?v=202612050950">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Mac's Jacks">
-<meta name="app-version" content="202611051027">
+<meta name="app-version" content="202612050950">
 <style>
 
 :root{--bg:#0d1f22;--panel:#13292d;--panel2:#183338;--ink:#e8f1ef;--mut:#9db5b1;--acc:#f0a03a;--acc2:#ff6b3d;--tide:#5cc8ff;--good:#57d18a;--line:#25464b}
@@ -79,6 +79,18 @@ footer{color:var(--mut);font-size:.8rem;text-align:center;padding:10px 12px 30px
 
 .adjb{display:inline-block;font-size:.78rem;padding:2px 8px;border-radius:999px;background:#1d3a44;border:1px solid #2e6a7a;color:#cfeeff;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .adjrow{margin:6px 0}
+
+.hbform{margin-top:10px;padding:10px;border:1px solid #2b5157;border-radius:10px;background:#0d1f22}
+.hbform[hidden]{display:none}
+.hbitem{margin-top:10px;padding:10px;border:1px solid #6a3a1a;border-radius:12px;background:#1d1510}
+.hbt{font-size:.95rem}
+.hbchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.hbchips span{font-size:.76rem;background:#2a1f16;border:1px solid #6a4a2a;color:#ffd9a8;border-radius:999px;padding:2px 8px}
+.hbok{color:#ffd9a8}
+.hotb{margin:4px 0 6px;padding:5px 8px;border-radius:8px;background:#3a2410;border:1px solid #c9741f;color:#ffd9a8;font-size:.85rem;font-weight:600}
+.hotb span{font-weight:400}
+.hotb small{display:block;font-weight:400;color:#e8c9a0;margin-top:2px}
+
 
 /* ---- Baffle tides ---- */
 
@@ -191,6 +203,16 @@ label.cfile{display:inline-block;cursor:pointer;background:#20454a;border:1px so
 .cyn:has(input:checked){background:#1f4b50;border-color:#5fd1c1}
 #cFormCard.co .cadd{background:none;padding:0}
 #cFormCard [hidden]{display:none!important}
+.hbform{margin-top:10px;padding:10px;border:1px solid #2b5157;border-radius:10px;background:#0d1f22}
+.hbform[hidden]{display:none}
+.hbitem{margin-top:10px;padding:10px;border:1px solid #6a3a1a;border-radius:12px;background:#1d1510}
+.hbt{font-size:.95rem}
+.hbchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.hbchips span{font-size:.76rem;background:#2a1f16;border:1px solid #6a4a2a;color:#ffd9a8;border-radius:999px;padding:2px 8px}
+.hbok{color:#ffd9a8}
+.hotb{margin:4px 0 6px;padding:5px 8px;border-radius:8px;background:#3a2410;border:1px solid #c9741f;color:#ffd9a8;font-size:.85rem;font-weight:600}
+.hotb span{font-weight:400}
+.hotb small{display:block;font-weight:400;color:#e8c9a0;margin-top:2px}
 
 nav.tabs a[data-tab=map].on{box-shadow:inset 0 3px 0 #7bd88f}
 nav.tabs a .ts{display:none}
@@ -474,6 +496,7 @@ input:disabled{opacity:.4}
       <br>• <b>Light flood / runoff:</b> a boost from the onset, peaking a few days in and lasting ~10–14 days.
       <br>• <b>Big flood:</b> ~3–5 days after the peak a modest penalty (dirty water, debris), then a <b>strong boost from ~day 7 to day 14</b> (the prime post-flood window) even if the river is still high, tapering by ~day 21.
       <br>It is added on top of the weather/conditions score and shows as a 🌊 chip in the day stats, 7-day outlook and window reasons; the Gauges tab flags the prime window. If the gauge history is too short to see a flood 1–3 weeks back, the app says so.</p></details>
+    <details><summary>🔥 Hot bite pattern &amp; the light-penalty ease</summary><p><b>Hot bite (phone only):</b> in the Catch log tab, tag a session (☆ on a logged session, or <i>Add a hot session</i> for a past one). The app snapshots the conditions: how long after the run-in start <i>at each km</i> the water was (the tide wave travels up the creek), the moon transit, days since the last fresh and flood, pressure and its 72 h span, springs/neaps, light and wind. Bite-times windows that match get a 🔥 badge and up to +7 points (½ strength with one tagged session, ¾ with 2–4, full at 5+). Tags never leave the phone.</p><p><b>Light-penalty ease:</b> when the water is <i>rising</i> at your km and the moon is within ~1 h of overhead, the bright-sun light penalty is eased by up to 20% of its gap (about +4–6 points in full sun; none at night).</p></details>
     <details><summary>Solunar (≈14%)</summary><p>Major periods: ~2 hours centred on the moon overhead (upper transit) and underfoot (lower transit). Minor periods: ~1 hour centred on moonrise and moonset. Scores taper toward the edges.</p></details>
     <details><summary>Moon phase (≈5%)</summary><p>New and full moons (bigger tides, stronger feeding cues) get a boost; quarter moons are neutral.</p></details>
     <details><summary>Weather (≈15%) — drizzle &amp; storm build-up are triggers</summary><p><b>Triggers (boost):</b> <b>drizzle / light rain</b> (~0.1–2 mm/h, or a drizzle forecast) — also counts as low light in the daytime; <b>storm build-up</b> — from the Open-Meteo forecast’s thunderstorm/shower codes, CAPE (atmospheric instability), lifted index and rain probability, the boost runs from ~3 h <i>before</i> the storm/instability peak to its onset, stronger with a <b>falling barometer</b> and <b>warm humid air</b>; a falling barometer on its own; overcast skies. Combined with a run-in start in low light these give the highest scores of all.</p><p><b>Penalties only for:</b> very heavy rain (&gt; ~8 mm/h), strong wind (&gt; 30 km/h) and the first few days of dirty water after a <b>big flood</b> (modest — see the flood cycle below). <b>Lightning at your spot</b> isn’t scored down much but is flagged <b>⚠</b> — get off the water. Rising barometer is now neutral. Offline, the last cached forecast is used.</p></details>
@@ -703,6 +726,22 @@ input:disabled{opacity:.4}
   <p class="mut" style="margin:8px 0 0">Log every session, including ones with <b>no bites</b> — catch <i>rate</i> per hour is what tests the bite-time predictions. The predicted score, tide stage (minutes from run-in start), light, solunar, moon and tide source are attached automatically (weather too if Bite times has the forecast loaded for that spot).</p>
 </section>
 
+<section class="card" id="hbCard">
+  <h2>🔥 Hot bite patterns <span class="mut" id="hbCount"></span></h2>
+  <p class="mut" style="margin:0 0 6px">When the jacks are firing, tag it. The app snapshots the conditions (tide stage up the creek, moon, days since the last fresh, pressure, springs/neaps, light, wind) and then flags matching windows in <b>Bite times</b>. <b>Stays on this phone only</b> — never shared, never sent anywhere.</p>
+  <div class="mut" id="hbSum"></div>
+  <div class="row" style="margin-top:8px"><button class="pri" id="hbAdd">➕ Add a hot session</button></div>
+  <div id="hbForm" hidden class="hbform">
+    <div class="row"><label class="mut">Start <input type="datetime-local" id="hbS0" step="60"></label><label class="mut">End <input type="datetime-local" id="hbS1" step="60"></label></div>
+    <div class="row" style="margin-top:6px"><label class="mut" style="flex:1 1 200px">From spot <select id="hbFrom" style="width:100%"></select></label><label class="mut" style="flex:1 1 200px">To spot <select id="hbTo" style="width:100%"></select></label></div>
+    <div class="mut" style="margin-top:4px">Spots come from your own spots list. For one spot, pick it in both boxes.</div>
+    <div class="row" style="margin-top:6px"><input type="text" id="hbNote" placeholder="Note (optional, stays on this phone)"></div>
+    <div class="row" style="margin-top:8px"><button class="pri" id="hbSave">🔥 Save hot session</button><button id="hbCancel">Cancel</button></div>
+  </div>
+  <div class="mut" id="hbMsg" style="margin-top:6px"></div>
+  <div id="hbList"></div>
+</section>
+
 <section class="card" id="cFormCard" hidden>
   <h2 id="cFormTitle">Session</h2>
   <div class="row"><b style="min-width:52px">Spot</b>
@@ -789,7 +828,7 @@ input:disabled{opacity:.4}
   <div id="planB"></div>
 </div></div>
 
-<footer>Data: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (marine, forecast, geocoding; CC BY 4.0). Sun &amp; moon computed locally (SunCalc-style algorithms, after V. Agafonkin, BSD-2).<br>Data: Maritime Safety Queensland / Qld Government tide gauge data (data.qld.gov.au, CC BY 4.0) · MSQ 2025 Semidiurnal Tidal Planes · Bureau of Meteorology river heights (CC BY) · © OpenStreetMap contributors (ODbL). Tide prediction tables © Commonwealth of Australia (BoM) — embedded 2026 Bundaberg high/low times are reproduced for comparison only.<br><span class="mut">Mac's Jacks build 202611051027</span></footer>
+<footer>Data: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (marine, forecast, geocoding; CC BY 4.0). Sun &amp; moon computed locally (SunCalc-style algorithms, after V. Agafonkin, BSD-2).<br>Data: Maritime Safety Queensland / Qld Government tide gauge data (data.qld.gov.au, CC BY 4.0) · MSQ 2025 Semidiurnal Tidal Planes · Bureau of Meteorology river heights (CC BY) · © OpenStreetMap contributors (ODbL). Tide prediction tables © Commonwealth of Australia (BoM) — embedded 2026 Bundaberg high/low times are reproduced for comparison only.<br><span class="mut">Mac's Jacks build 202612050950</span></footer>
 <script>
 /* Mac's Jacks shell: tabs, shared date, cross-tab hooks */
 window.FT=(function(){const FT={};
@@ -978,7 +1017,8 @@ function makeWxFn(tt,h){const has=k=>Array.isArray(h[k])&&h[k].some(v=>v!=null);
     let best=0,bk=0;for(let k=0;k<=6;k++){const s=spAt(t+k*1800e3)*(1-0.05*k);if(s>best){best=s;bk=k/2;}}
     const tp=t+bk*3600e3;let stormAhead6=false;for(let k=1;k<=6;k++)if(THUNDER(codeAt(t+k*3600e3)))stormAhead6=true;
     const cl=v=>v==null?null:Math.max(0,v);
-    return{p,dp3:p!=null&&p3!=null?p-p3:null,wind:cl(wind),gust:cl(G(t)),cloud:C(t)==null?null:clamp(C(t)/100)*100,rain:rainAt(t),rh:RH(t),temp:T(t),code:codeAt(t),pp:PP(t)==null?null:clamp(PP(t)/100)*100,
+    let pmn=null,pmx=null;if(p!=null)for(let k=0;k<=72;k+=6){const v=P(t-k*3600e3);if(v!=null){if(pmn==null||v<pmn)pmn=v;if(pmx==null||v>pmx)pmx=v;}}
+    return{p,pmn,pmx,dp3:p!=null&&p3!=null?p-p3:null,wind:cl(wind),gust:cl(G(t)),cloud:C(t)==null?null:clamp(C(t)/100)*100,rain:rainAt(t),rh:RH(t),temp:T(t),code:codeAt(t),pp:PP(t)==null?null:clamp(PP(t)/100)*100,
       cape:cl(CAPE(t)),li:LI(t),storm:{v:best,inH:bk,cape:cl(CAPE(tp)),li:LI(tp),pp:PP(tp),code:codeAt(tp)},stormAhead:stormAhead6};};}
 function weatherFactor(w,fr){ // w from makeWxFn (older {p,dp3,wind,rain,cloud,rh,temp,code} objects also work); fr = fresh-flow {adj,note}
   const notes=[];let v=0.5;const o={dz:0,storm:0,lightning:false,heavy:false,windy:false};
@@ -1085,7 +1125,7 @@ function spotTide(T,t,ext,runIn,type){const N=STYPES[type];if(!N||!T)return T;co
 /* --- main day computation --- */
 const W={light:0.28,tide:0.38,sol:0.14,moon:0.05,wx:0.15};
 function computeDay(opts){
-  const{dateStr,tz,lat,lng,tideFn,ext,wxFn,sstFn,stepMin=15,weekRange,runIn,spotType,fresh,spotDepth}=opts;
+  const{dateStr,tz,lat,lng,tideFn,ext,wxFn,sstFn,stepMin=15,weekRange,runIn,spotType,fresh,spotDepth,hot}=opts;
   const t0=dayStart(dateStr,tz),t1=dayStart(addDays(dateStr,1),tz);
   const ev=opts.ev||sunMoonEvents(t0-4*3600e3,t1+4*3600e3,lat,lng);
   const illum=moonIllum((t0+t1)/2);const mpf=moonPhaseFactor(illum.phase);
@@ -1098,13 +1138,17 @@ function computeDay(opts){
   const DEP=(()=>{if(!(spotDepth==='s'||spotDepth==='d')||range==null||!weekRange||!weekRange.max)return null;const dev=Math.max(-1,Math.min(1,(range/weekRange.max-0.75)/0.25));
     const adj=(spotDepth==='s'?1:-1)*0.08*dev;if(Math.abs(adj)<0.005)return null;
     return{adj,depth:spotDepth,label:`${spotDepth==='s'?'Shallow (1–3 m)':'Deep (6 m+)'} spot on a ${dev>0?'big / spring':'small / neap'} tide ${adj>0?'+':'−'}${Math.round(Math.abs(adj)*100)}%`};})();
+  /* hot-bite helpers: minutes since the run-in start AT THIS KM (travelling wave) and minutes to the nearest major solunar transit */
+  const hotRi=t=>{if(!runIn||!runIn.length)return null;let b=null;for(const r of runIn){if(r.t<=t+3600e3&&(b==null||r.t>b.t))b=r;}return b&&t-b.t<=13*3600e3?Math.round((t-b.t)/60e3):null;};
+  const hotMo=t=>{let m=null,k=null;for(const x of ev.transits){const d=Math.abs(t-x.t)/60e3;if(m==null||d<m){m=d;k=x.over?'over':'under';}}return [m,k];};
   const pts=[];
   for(let t=t0;t<t1;t+=stepMin*60e3){
     const wx=wxFn?wxFn(t):null;
-    const L=lightFactor(sunAlt(t,lat,lng),wx?wx.cloud:null,wx?wx.rain:null,wx?wx.code:null);
+    let L=lightFactor(sunAlt(t,lat,lng),wx?wx.cloud:null,wx?wx.rain:null,wx?wx.code:null);
     let T=ext&&ext.length?tideFactor(t,ext,runIn,rangeN):null;
     if(T&&spotType&&STYPES[spotType])T=spotTide(T,t,ext,runIn,spotType);
     const S=solunarFactor(t,ev);
+    if(T&&T.rising&&S.major&&S.ev&&S.ev.over&&S.v>0&&L.v<0.97){const e=0.2*S.v;L={v:L.v+(1-L.v)*e,label:L.label+' (eased: rising tide + moon overhead)',eased:e};}
     const sst=sstFn?sstFn(t):null;const TF=tempFactor(sst,month,lat);
     const WX=weatherFactor(wx,freshAdj(fresh,t));
     let raw,wsum;
@@ -1114,7 +1158,8 @@ function computeDay(opts){
     const mult=0.45+0.55*TF.v;
     // map: raw ~0.35..0.95 => 0..100
     let score=clamp((raw*mult-0.25)/0.70)*100;if(T&&DEP)score=Math.max(0,Math.min(100,score*(1+DEP.adj)));
-    pts.push({t,score:Math.round(score),DEP:T?DEP:null,L,T,S,TF,WX,wx,sst,tide:tideFn?tideFn(t):null,alt:sunAlt(t,lat,lng)});
+    let HOT=null;if(hot&&hot.at){const mo=hotMo(t);HOT=hot.at({t,ri:hotRi(t),mo:mo[0],mk:mo[1],alt:sunAlt(t,lat,lng),wx,phase:illum.phase});if(HOT&&HOT.pts>0)score=Math.min(100,score+HOT.pts);}
+    pts.push({t,score:Math.round(score),HOT,DEP:T?DEP:null,L,T,S,TF,WX,wx,sst,tide:tideFn?tideFn(t):null,alt:sunAlt(t,lat,lng)});
   }
   const hourly=[];for(let i=0;i<pts.length;i+=60/stepMin){const sl=pts.slice(i,i+60/stepMin);hourly.push({t:sl[0].t,score:Math.round(sl.reduce((a,b)=>a+b.score,0)/sl.length)});}
   const top4=[...hourly].sort((a,b)=>b.score-a.score).slice(0,4);
@@ -1502,6 +1547,91 @@ const ramp=s=>band(s)[1];ramp.ink=s=>band(s)[2];ramp.bands=RS;
 ramp.legend=()=>RS.map(r=>`<span class="rlg"><i style="background:${r[1]}"></i>${r[3]}</span>`).join('');
 G.FTRamp=ramp;
 })(typeof window!=='undefined'?window:self);
+</script>
+<script id="ft-hot">/* ===== Hot bite (phone-only) — core: store, condition features, pattern matcher =====
+   Mac tags a session as a "hot bite" (from the Catch log, or by adding a past one). The app snapshots the conditions that
+   session was fished in (travelling run-in age at the km band, moon transit, days since the last fresh, pressure, spring/neap,
+   light, wind) and later flags Bite-times windows whose conditions match, with a modest score nudge.
+   PRIVACY: everything here lives only in this phone's localStorage ('mj_hotbite'). It is never part of a catch-log session
+   record, the shared-catches relay, the CSV export, or the repo. (Spot names are whatever the phone's own spots file calls them.)
+   Match = weighted share of the tagged session's conditions that a slot meets (see FEATS); the nudge is modest by design:
+   at most +7 points, scaled by confidence (1 tagged session ≈ ½, 2–4 ≈ ¾, 5+ = full). */
+(function(root){'use strict';
+const KEY='mj_hotbite',DAY=864e5,clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const norm=l=>(!l||l==='M')?'B':l;
+const store={
+  load(){try{const a=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(a)?a:[];}catch(e){return [];}},
+  save(a){try{localStorage.setItem(KEY,JSON.stringify(a));}catch(e){}H.onChange.forEach(f=>{try{f();}catch(e){console.error(e);}});}};
+/* ---- fresh-flow (Mimdale) history: Baffle only ---- */
+let _mim={at:0,M:null};
+async function loadMim(){if(_mim.M&&Date.now()-_mim.at<30*60e3)return _mim.M;
+  const E0=Date.UTC(2025,11,31,14),MP=new Map();
+  const txt=async u=>{try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'});return r.ok?await r.text():null;}catch(e){return null;}};
+  try{const t=await txt('data/gauges.json');const j=t?JSON.parse(t):null;for(const x of (j&&j.series&&j.series.mimdale)||[])MP.set(x[0],x[1]);}catch(e){}
+  const c=await txt('data/539132_mimdale.csv');
+  if(c)for(const l of c.split('\n').slice(1)){const m=/^(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d),(-?[\d.]+)/.exec(l);if(m)MP.set(Math.round((Date.UTC(+m[1],m[2]-1,+m[3],+m[4],+m[5])-36e6-E0)/60e3),+m[6]);}
+  _mim={at:Date.now(),M:[...MP.entries()].sort((a,b)=>a[0]-b[0])};return _mim.M;}
+/* fresh / flood features as at time t (series truncated to t, so a past session sees what the app would have seen).
+   dQuiet = days since Mimdale last stood > base+0.08 m (0 if it is above that now); fl = the app's own flood-cycle state. */
+function mimFeat(M,t,now){
+  if(!M||M.length<10||!root.MJ)return null;now=now==null?Date.now():now;const E0=Date.UTC(2025,11,31,14);
+  const tt=Math.min(t,now),lim=(tt-E0)/60e3,add=Math.max(0,t-now)/DAY;
+  const X=M.filter(x=>x[0]<=lim);if(X.length<10||lim-X[X.length-1][0]>3*1440)return null;
+  const rec=X.filter(x=>x[0]>=lim-30*1440).map(x=>x[1]).sort((a,b)=>a-b),base=rec[Math.floor(rec.length*0.1)];
+  const last=X[X.length-1][1];let dQ=null;
+  if(last>base+0.08)dQ=0;else{for(let i=X.length-1;i>=0;i--){if(X[i][1]>base+0.08){dQ=(lim-X[i][0])/1440;break;}}}
+  let F=null;try{F=MJ.floodState(X,null,tt);}catch(e){}
+  const o={base:+base.toFixed(2),level:last,above:+(last-base).toFixed(2),dQuiet:dQ==null?null:+(dQ+(dQ===0&&last>base+0.08?0:add)).toFixed(1),fl:{kind:'none'}};
+  if(F&&(F.kind==='big'||F.kind==='light')){o.fl={kind:F.kind,peak:+F.peak.toFixed(2),rise:+F.rise.toFixed(2),dPeak:+((tt-F.peakT)/DAY+add).toFixed(1),dOnset:+((tt-F.onsetT)/DAY+add).toFixed(1)};}
+  return o;}
+/* spring/neap: signed days to the nearest new/full moon (+ = approaching, i.e. tides building; − = past) */
+function spring(phase){if(phase==null)return null;const d=Math.min(phase,Math.abs(phase-0.5),1-phase)*29.53;const building=(phase>0.75)||(phase>0.25&&phase<0.5);return +(building?d:-d).toFixed(1);}
+/* ---- matcher ----
+   A "slot" context c: {t, ri (min since the run-in start AT THIS KM — travelling wave), mo (min to nearest major solunar transit),
+   alt (sun altitude °), wx {p,pmn,pmx,wind,cloud}, phase}. */
+const FEATS=[
+ ['D','ri',3,(s,c)=>{if(!s.ri)return null;if(c.ri==null)return [false,'run-in age'];
+   /* travelling wave: compare with the run-in age window the tagged session had at the nearest sampled km */
+   let lo=s.ri[0],hi=s.ri[1];if(s.riKm&&s.riKm.length&&c.km!=null){let b=null;for(const q of s.riKm)if(b==null||Math.abs(q.km-c.km)<Math.abs(b.km-c.km))b=q;if(b&&Math.abs(b.km-c.km)<=1.6){lo=Math.min(b.a,b.b);hi=Math.max(b.a,b.b);}}
+   return [c.ri>=lo-45&&c.ri<=hi+45,'tide on the run-in ('+fmtRi(c.ri)+' after the turn here)'];}],
+ ['D','moon',2,(s,c)=>s.moonNear!=null&&s.moonNear<=75?(c.mo==null?[false,'moon']:[c.mo<=75&&(!s.moonKind||c.mk===s.moonKind),'moon '+(s.moonKind==='under'?'underfoot':'overhead')+' within ~1 h']):null],
+ ['R','fresh',1.5,(s,c)=>s.dQuiet!=null&&c.mf&&c.mf.dQuiet!=null?[Math.abs(c.mf.dQuiet-s.dQuiet)<=Math.max(3,0.35*s.dQuiet),'~'+Math.round(c.mf.dQuiet)+' d since the last fresh']:null],
+ ['R','flood',0.5,(s,c)=>s.fl&&c.mf&&c.mf.fl?(s.fl.kind==='none'&&c.mf.fl.kind==='none'?[true,'no recent flood']:s.fl.kind!=='none'&&c.mf.fl.kind!=='none'?[Math.abs(c.mf.fl.dPeak-s.fl.dPeak)<=Math.max(7,0.25*s.fl.dPeak),Math.round(c.mf.fl.dPeak)+' d since flood peak']:[false,'flood cycle']):null],
+ ['R','press',1,(s,c)=>s.p!=null&&c.wx&&c.wx.p!=null?[Math.abs(c.wx.p-s.p)<=6&&(s.pspan==null||c.wx.pmx==null||Math.abs((c.wx.pmx-c.wx.pmn)-s.pspan)<=5),'pressure '+Math.round(c.wx.p)+' hPa'+(c.wx.pmx!=null?' (72 h span '+(c.wx.pmx-c.wx.pmn).toFixed(0)+')':'')]:null],
+ ['R','spring',1,(s,c)=>s.spr!=null&&c.spr!=null?[Math.abs(c.spr-s.spr)<=3.5,(c.spr>=0?'springs building':'springs easing')+' ('+Math.abs(c.spr).toFixed(0)+' d)']:null],
+ ['D','light',2,(s,c)=>s.alt&&c.alt!=null?[c.alt>=s.alt[0]-10&&c.alt<=s.alt[1]+10,'light (sun '+Math.round(c.alt)+'°)']:null],
+ ['R','wind',0.5,(s,c)=>s.wind!=null&&c.wx&&c.wx.wind!=null?[Math.abs(c.wx.wind-s.wind)<=12,'wind '+Math.round(c.wx.wind)+' km/h']:null]];
+function fmtRi(m){if(m==null)return '—';const a=Math.abs(m);return (m<0?'−':'')+(a<60?a+' min':(a/60).toFixed(1)+' h');}
+function matchOne(e,c){const s=e.snap;if(!s)return null;const G={D:[0,0],R:[0,0]},why=[],miss=[];let tide=null;
+  for(const [grp,k,wt,f] of FEATS){const r=f(s,c);if(!r)continue;G[grp][1]+=wt;if(r[0]){G[grp][0]+=wt;why.push(r[1]);}else miss.push(r[1]);if(k==='ri')tide=r[0];}
+  if(!G.D[1])return null;
+  /* D = the conditions that change hour to hour (tide stage up the creek, moon transit, light); R = the slowly-changing regime
+     (days since fresh/flood, pressure, springs, wind) — nearly constant across a week, so it only modifies the match */
+  const D=G.D[0]/G.D[1],R=G.R[1]?G.R[0]/G.R[1]:1;let m=0.75*D+0.25*R;
+  if(tide===false)m=Math.min(m,0.6);   /* the tide stage is the core of the pattern: no tide match, no badge */
+  return{m,why,miss};}
+function confOf(n){return n>=5?{lab:'strong',k:1}:n>=2?{lab:'medium',k:0.75}:{lab:'low',k:0.5};}
+/* prep(spot): spot {sys,line,km}. Returns {n,conf,at(c)} or null when no tagged session covers that spot. */
+async function prep(spot){
+  const all=store.load();const ln=norm(spot.line);
+  const E=all.filter(e=>e.sys===spot.sys&&norm(e.line)===ln&&spot.km!=null&&spot.km>=e.kmLo-1.5&&spot.km<=e.kmHi+1.5);
+  if(!E.length)return null;
+  let M=null;if(spot.sys==='baffle'){try{M=await loadMim();}catch(e){}}
+  const now=Date.now(),conf=confOf(E.length),cache=new Map();
+  const mfAt=t=>{if(!M)return null;const k=Math.floor(Math.min(t,now)/36e5)+':'+(t>now?Math.floor((t-now)/36e5):0);let v=cache.get(k);if(v===undefined){v=mimFeat(M,t,now);cache.set(k,v);}return v;};
+  return{n:E.length,conf:conf.lab,entries:E,at(c){
+    c.mf=mfAt(c.t);c.spr=spring(c.phase);c.km=spot.km;
+    let best=null;for(const e of E){const r=matchOne(e,c);if(r&&(!best||r.m>best.m))best=r;}
+    if(!best)return null;
+    const pts=best.m>=0.8?conf.k*7*clamp((best.m-0.75)/0.25,0,1):0;
+    return{m:+best.m.toFixed(2),badge:best.m>=0.8,pts:+pts.toFixed(2),n:E.length,conf:conf.lab,why:best.why,miss:best.miss};}};}
+const H={KEY,store,loadMim,mimFeat,spring,matchOne,prep,confOf,fmtRi,FEATS,onChange:[],
+  hasSid:id=>store.load().some(e=>e.sid===id),
+  add(e){const a=store.load();a.push(e);store.save(a);return e;},
+  remove(id){store.save(store.load().filter(e=>e.id!==id));},
+  removeSid(id){store.save(store.load().filter(e=>e.sid!==id));}};
+root.FTHot=H;
+})(typeof window!=='undefined'?window:globalThis);
 </script>
 <script id="ft-engine">/* ===== Multi-system tide engine =====
    FT.makeSystemBT(S) turns a data/systems/<id>.json file into an object with the same API as the Baffle model (window.BT),
@@ -2501,7 +2631,7 @@ async function run(){
   const start=MJ.addDays(dateStr,-1),end=MJ.addDays(dateStr,7);
   const ll=`latitude=${loc.lat.toFixed(4)}&longitude=${loc.lng.toFixed(4)}`;
   const mUrl=`https://marine-api.open-meteo.com/v1/marine?${ll}&hourly=sea_level_height_msl,sea_surface_temperature&timezone=auto&start_date=${start}&end_date=${end}&cell_selection=sea`;
-  const fUrl=`https://api.open-meteo.com/v1/forecast?${ll}&hourly=pressure_msl,wind_speed_10m,wind_gusts_10m,cloud_cover,precipitation,precipitation_probability,relative_humidity_2m,temperature_2m,weather_code,cape,lifted_index&timezone=auto&wind_speed_unit=kmh&start_date=${start}&end_date=${end}`;
+  const fUrl=`https://api.open-meteo.com/v1/forecast?${ll}&hourly=pressure_msl,wind_speed_10m,wind_gusts_10m,cloud_cover,precipitation,precipitation_probability,relative_humidity_2m,temperature_2m,weather_code,cape,lifted_index&timezone=auto&wind_speed_unit=kmh&start_date=${MJ.addDays(dateStr,-4)}&end_date=${end}`;
   const [mr,fr]=await Promise.allSettled([getJSON(mUrl,'m'),getJSON(fUrl,'f')]);
   const marine=mr.status==='fulfilled'?mr.value:null, fc=fr.status==='fulfilled'?fr.value:null;
   const tz=(fc&&fc.timezone)||(marine&&marine.timezone)||loc.tz||Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -2536,10 +2666,11 @@ async function run(){
   if($('openBaffle'))$('openBaffle').onclick=()=>{FT.baffleSelect(BZ,bafName(BZ,loc.baffleLine),loc.baffleLine);FT.setDate($('mj-date').value,'bite');FT.showTab('baffle');};
   setLocInfo(cell);
   const fresh=BZ!=null?await getFresh().catch(()=>null):null;
+  const HOTO=(BZ!=null&&window.FTHot)?await FTHot.prep({sys:window.FT.SYS||'baffle',line:loc.baffleLine,km:loc.baffleKm}).catch(e=>{console.error('hot',e);return null;}):null;
   // week
   let weekRange=null;if(ext&&ext.length>1){let mx=0;for(let i=1;i<ext.length;i++)mx=Math.max(mx,Math.abs(ext[i].h-ext[i-1].h));weekRange={max:mx};}
-  const days=[];for(let i=0;i<7;i++){const ds=MJ.addDays(dateStr,i);days.push(MJ.computeDay({dateStr:ds,tz,lat:loc.lat,lng:loc.lng,tideFn,ext,wxFn,sstFn,weekRange,runIn,spotType:SPT,fresh,spotDepth:SPD}));}
-  state={tz,days,sel:0,dateStr,hasTide:!!tideFn,spotType:SPT,spotDepth:SPD,wxFn,sstFn,fresh,runId:Date.now()};
+  const days=[];for(let i=0;i<7;i++){const ds=MJ.addDays(dateStr,i);days.push(MJ.computeDay({dateStr:ds,tz,lat:loc.lat,lng:loc.lng,tideFn,ext,wxFn,sstFn,weekRange,runIn,spotType:SPT,fresh,spotDepth:SPD,hot:HOTO}));}
+  state={tz,days,sel:0,dateStr,hasTide:!!tideFn,spotType:SPT,spotDepth:SPD,wxFn,sstFn,fresh,hot:HOTO,runId:Date.now()};
   window.__MJ_STATE=state;
   renderDay(0);renderWeek();
   document.body.dataset.biteReady='1';
@@ -2571,7 +2702,7 @@ function renderDay(i){
   ];
   $('mj-stats').innerHTML=stats.map(s=>`<div class="stat"><small>${s[0]}</small><b>${s[1]}</b></div>`).join('');
   // windows
-  $('mj-windows').innerHTML=d.windows.length?d.windows.map(w=>{const r=reasons(w.peak);return `<div class="win" style="border-color:${scoreColor(w.score)}"><div class="sc" style="color:${scoreColor(w.score)}">${w.score}</div><div><div class="t">${fmtT(w.start,tz)} – ${fmtT(w.end,tz)}</div><ul>${r.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul></div></div>`;}).join(''):'<p class="mut">No standout windows.</p>';
+  $('mj-windows').innerHTML=(d.windows.length?d.windows.map(w=>{const r=reasons(w.peak);return `<div class="win" style="border-color:${scoreColor(w.score)}"><div class="sc" style="color:${scoreColor(w.score)}">${w.score}</div><div><div class="t">${fmtT(w.start,tz)} – ${fmtT(w.end,tz)}</div>${hotBadge(w)}<ul>${r.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul></div></div>`;}).join(''):'<p class="mut">No standout windows.</p>')+hotRuns(d);
   drawChart(d);try{renderMySpots();}catch(e){console.error('myspots',e);}try{renderLure();}catch(e){console.error('lure',e);}
   $('mj-hours').innerHTML=d.hourly.map(h=>`<div class="hr" style="background:${scoreColor(h.score)}" title="${fmtT(h.t,tz)}: ${h.score}">${h.score}<span>${fmtT(h.t,tz,{minute:undefined}).replace(':00','')}</span></div>`).join('');
   document.querySelectorAll('.day').forEach((el,k)=>el.classList.toggle('sel',k===i));
@@ -2579,7 +2710,12 @@ function renderDay(i){
 function runInTxt(d){const tz=state.tz;if(!state.hasTide)return 'n/a (no tide data)';const L=d.runIns||[];
   if(!L.length)return loc.baffleKm!=null?'none today (neap — tide not reaching)':'—';
   return L.map(r=>`${fmtT(r.t,tz)} <span class="mut" style="font-size:.75rem">±${Math.round(r.u)}′ ${r.kind==='rise'?'water starts rising':'low turn'}</span>`).join('<br>');}
+function hotOf(a,b){let best=null;const d=state.days[state.sel];for(const p of d.pts){if(p.t>=a&&p.t<b&&p.HOT&&p.HOT.badge&&(!best||p.HOT.m>best.m))best=p.HOT;}return best;}
+function hotRuns(d){const R=[];let cur=null;for(const p of d.pts){if(p.HOT&&p.HOT.badge){if(cur&&p.t-cur.e<=15*60e3){cur.e=p.t;if(p.HOT.m>cur.h.m)cur.h=p.HOT;}else{cur={s:p.t,e:p.t,h:p.HOT};R.push(cur);}}}
+  return R.length?`<div class="hotb">🔥 Hot-bite match times<small>${R.map(r=>fmtT(r.s,state.tz)+'–'+fmtT(r.e+15*60e3,state.tz)+' ('+Math.round(r.h.m*100)+'%, '+r.h.conf+' confidence)').join(' · ')}</small></div>`:'';}
+function hotBadge(w){const h=hotOf(w.start,w.end);if(!h)return '';return `<div class="hotb">🔥 Matches your hot-bite pattern <span>· ${h.conf} confidence (${h.n} tagged session${h.n>1?'s':''}) · ${Math.round(h.m*100)}% match${h.pts>=0.5?' · +'+Math.round(h.pts)+' pts':''}</span><small>${esc(h.why.join(' · '))}${h.miss.length?' — not matching: '+esc(h.miss.join(', ')):''}</small></div>`;}
 function reasons(p){const tz=state.tz,r=[];
+  if(p.HOT&&p.HOT.badge)r.push('🔥 Matches your hot-bite pattern ('+Math.round(p.HOT.m*100)+'%, '+p.HOT.conf+' confidence)');
   r.push(p.L.label);
   if(p.T&&p.T.riRef&&/run-in start|first of the run-in/i.test(p.T.label)){const q=p.T.riRef;r.push(`${p.T.label} (${q.kind==='rise'?'water starts rising':'low turn'} ${fmtT(q.t,tz)} ±${Math.round(q.u)}′)`);}
   else if(p.T&&p.T.stype){const a=p.T.prev,b=p.T.next;r.push(`${p.T.label} (${a.high?'high':'low'} ${fmtT(a.t,tz)} → ${b.high?'high':'low'} ${fmtT(b.t,tz)})`);}
@@ -2640,7 +2776,7 @@ function drawChart(d){
 }
 function renderWeek(){
   $('mj-days').innerHTML=state.days.map((d,i)=>{const b=[...d.windows].sort((a,b2)=>b2.score-a.score)[0];const sst=d.pts.find(p=>p.sst!=null);
-    return `<div class="day${i===state.sel?' sel':''}" data-i="${i}"><div class="dn">${fmtDay(d.dateStr)}</div><div class="stars">${stars(d.rating)}</div>${wxDayTxt(d,true)?`<div class="ds wxb">${wxDayTxt(d,true)}</div>`:""}<div class="bar"><i style="width:${d.rating}%"></i></div><div class="ds"><b style="color:var(--ink)">${d.rating}</b>/100 · ${MJ.phaseEmoji(d.illum.phase,loc.lat)} ${Math.round(d.illum.fraction*100)}%</div>${b?`<div class="ds">Best ${fmtT(b.start,state.tz)}–${fmtT(b.end,state.tz)}</div>`:''}${(d.runIns||[]).length?`<div class="ds" style="color:#7ff0c8">🎣 Run-in ${d.runIns.map(r=>fmtT(r.t,state.tz)+(r.kind==='rise'?'*':'')).join(', ')}</div>`:''}<div class="ds">${d.range!=null?'Range '+d.range.toFixed(1)+'m':''}${sst?' · '+sst.sst.toFixed(0)+'°C':''}</div></div>`;}).join('');
+    return `<div class="day${i===state.sel?' sel':''}" data-i="${i}"><div class="dn">${fmtDay(d.dateStr)}</div><div class="stars">${stars(d.rating)}</div>${d.pts.some(p=>p.HOT&&p.HOT.badge)?`<div class="ds" style="color:#ffb15c">🔥 hot-bite match</div>`:""}${wxDayTxt(d,true)?`<div class="ds wxb">${wxDayTxt(d,true)}</div>`:""}<div class="bar"><i style="width:${d.rating}%"></i></div><div class="ds"><b style="color:var(--ink)">${d.rating}</b>/100 · ${MJ.phaseEmoji(d.illum.phase,loc.lat)} ${Math.round(d.illum.fraction*100)}%</div>${b?`<div class="ds">Best ${fmtT(b.start,state.tz)}–${fmtT(b.end,state.tz)}</div>`:''}${(d.runIns||[]).length?`<div class="ds" style="color:#7ff0c8">🎣 Run-in ${d.runIns.map(r=>fmtT(r.t,state.tz)+(r.kind==='rise'?'*':'')).join(', ')}</div>`:''}<div class="ds">${d.range!=null?'Range '+d.range.toFixed(1)+'m':''}${sst?' · '+sst.sst.toFixed(0)+'°C':''}</div></div>`;}).join('');
   document.querySelectorAll('.day').forEach(el=>el.onclick=()=>renderDay(+el.dataset.i));
 }
 
@@ -3638,7 +3774,8 @@ function renderList(){const L=LOG.filter(s=>s.end!=null).sort((a,b)=>b.start-a.s
       <b>${fD(s.start)} ${fT(s.start)}–${fT(s.end)}</b> <span class="mut">(${dur((s.end-s.start)/60e3)})</span>${shareTag(s)}${isTest()&&s.test?'<span class="ctag q">TEST</span>':''}<br>
       <span class="mut">${spotDesc(s.spot)}</span><br>
       ${n?`🐟 ${n} bite${n>1?'s':''}${fish!==n?` (${fish} landed)`:''} — ${esc(sp)}`:'<span class="mut">No bites</span>'} · <span class="mut">peak ${mx!=null?mx:'—'}, ${s.ctx?TSRCN[s.ctx.tideSrc]+(s.ctx.wx?' + weather':(isHist(s)?' · weather unknown':'')):'no context'}${isHist(s)?' <span class="ctag">historical</span>':''}${s.rough?' <span class="ctag">approx. time</span>':''}${s.co?' <span class="ctag">catch-only</span>':''}${s.bait&&s.bait.cat?' · '+esc(BAITN[s.bait.cat]):''}</span>${s.cans?`<br><span class="mut">🍺 ${s.cans} tinn${s.cans===1?'y':'ies'} cracked</span>`:''}
-      </div><div class="row" style="flex-direction:column;gap:4px"><button class="sm" data-ed="${s.id}">✏️</button><button class="sm" data-rm="${s.id}">🗑</button></div></div>`;}).join('');
+      </div><div class="row" style="flex-direction:column;gap:4px"><button class="sm" data-ed="${s.id}">✏️</button><button class="sm" data-hot="${s.id}" title="Hot bite? Tag this session (phone only)">${window.FTHot&&FTHot.hasSid(s.id)?'🔥':'☆'}</button><button class="sm" data-rm="${s.id}">🗑</button></div></div>`;}).join('');
+  $('cList').querySelectorAll('[data-hot]').forEach(b=>b.onclick=()=>{if(FT.hot)FT.hot.tagSession(byId(b.dataset.hot),b);});
   $('cList').querySelectorAll('[data-ed]').forEach(b=>b.onclick=()=>openForm(byId(b.dataset.ed),'edit'));
   $('cList').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{const s=byId(b.dataset.rm);if(!confirm('Delete this session'+(s.share&&s.share.sid?' (and remove it from the shared table)':'')+'?'))return;
     if(s.share&&s.share.sid)queueDel(s);LOG=LOG.filter(x=>x!==s);save();renderAll();flush();});}
@@ -3890,6 +4027,127 @@ function init(){fillSelects();
   document.body.dataset.logReady='1';
   FT.catchLog={importCSV,parseRoughTime,parseRoughDate,exportCSV,flush,loadCom,get log(){return LOG;},reload(){LOG=LS.get(K.log,[]);renderAll();}};}
 try{init();}catch(e){console.error('catch log init',e);}
+})();
+</script>
+<script type="text/ft-deferred" id="ft-hotui">/* ===== Hot bite (phone-only) — UI: snapshot builder, Catch-log card, tag buttons ===== */
+(function(){
+'use strict';
+const $=id=>document.getElementById(id),FT=window.FT,H=window.FTHot;
+if(!H||!$('hbCard')){console.warn('hot bite: not mounted');return;}
+const TZ='Australia/Brisbane',Q=15*60e3,AEST=10*3600e3,GEN=!!(window.BT&&BT.generic),SYS=FT.SYS||'baffle';
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const toLocalInput=ms=>{const d=new Date(ms+AEST);return `${d.getUTCFullYear()}-${pad(d.getUTCMonth()+1)}-${pad(d.getUTCDate())}T${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}`;};
+const fromLocalInput=v=>{const m=/^(\d{4})-(\d\d)-(\d\d)[T ](\d\d):(\d\d)/.exec(v||'');return m?Date.UTC(+m[1],m[2]-1,+m[3],+m[4],+m[5])-AEST:null;};
+const fT=ms=>new Intl.DateTimeFormat('en-AU',{timeZone:TZ,hour:'numeric',minute:'2-digit',hour12:true}).format(new Date(ms)).replace(' am','am').replace(' pm','pm');
+const fD=ms=>new Intl.DateTimeFormat('en-AU',{timeZone:TZ,weekday:'short',day:'numeric',month:'short'}).format(new Date(ms));
+const rid=()=>Array.from(crypto.getRandomValues(new Uint8Array(5)),b=>b.toString(16).padStart(2,'0')).join('');
+const ptAt=(km,line)=>GEN?BT.pointOnLine(km,line||'M'):BT.pointAtKm(km);
+/* ---- weather for any past/future session: forecast API first (back ~3 months), archive for older ---- */
+const _wx=new Map();
+async function wxFor(lat,lng,t0,t1){
+  const day=ms=>new Date(ms+AEST).toISOString().slice(0,10),a=day(t0-4*864e5),b=day(t1+864e5),k=lat.toFixed(2)+','+lng.toFixed(2)+a+b;
+  if(_wx.has(k))return _wx.get(k);
+  const q=`latitude=${lat.toFixed(4)}&longitude=${lng.toFixed(4)}&hourly=pressure_msl,wind_speed_10m,cloud_cover&timezone=Australia%2FBrisbane&wind_speed_unit=kmh&start_date=${a}&end_date=${b}`;
+  let j=null;
+  for(const base of ['https://api.open-meteo.com/v1/forecast?','https://archive-api.open-meteo.com/v1/archive?']){
+    try{const r=await fetch(base+q);const x=await r.json();if(x&&x.hourly&&!x.error){j=x;break;}}catch(e){}}
+  let fn=null;if(j){const tt=j.hourly.time.map(s=>MJ.parseLocalIso(s,TZ));fn=MJ.makeWxFn(tt,j.hourly);}
+  _wx.set(k,fn);return fn;}
+/* ---- snapshot of the conditions a session was fished in ---- */
+async function snapshot(o){
+  const {line,kmLo,kmHi,start,end}=o,mid=(start+end)/2;
+  const kms=[...new Set([kmLo,(kmLo+kmHi)/2,kmHi].map(x=>+x.toFixed(2)))];
+  const pm=ptAt((kmLo+kmHi)/2,line),lat=pm[0],lng=pm[1];
+  const wx=await wxFor(lat,lng,start,end);
+  const ev=MJ.sunMoonEvents(start-6*3600e3,end+6*3600e3,lat,lng);
+  const riAll=[],per=[],alts=[],ws=[],cl=[],ps=[],sp=[];let moonNear=null,moonKind=null;
+  for(const km of kms){const p=ptAt(km,line);const c=FT.biteCtx({kind:'hot',km,line:line||undefined,lat:p[0],lng:p[1]},start,end);
+    const rs=c.slots.map(s=>s.ri).filter(x=>x!=null);if(rs.length){riAll.push(...rs);per.push({km,a:rs[0],b:rs[rs.length-1]});}
+    for(const s of c.slots)alts.push(MJ.sunAlt(s.t,p[0],p[1]));}
+  for(let t=Math.floor(start/Q)*Q;t<end;t+=Q){
+    for(const x of ev.transits){const d=Math.abs(t-x.t)/60e3;if(moonNear==null||d<moonNear){moonNear=d;moonKind=x.over?'over':'under';}}
+    const w=wx?wx(t):null;if(w){if(w.wind!=null)ws.push(w.wind);if(w.cloud!=null)cl.push(w.cloud);if(w.p!=null){ps.push(w.p);if(w.pmx!=null)sp.push(w.pmx-w.pmn);}}}
+  const mean=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null,r1=x=>x==null?null:Math.round(x*10)/10;
+  const ill=MJ.moonIllum(mid);let M=null;if(SYS==='baffle'){try{M=await H.loadMim();}catch(e){}}
+  const mf=M?H.mimFeat(M,mid):null;
+  return{ri:riAll.length?[Math.min(...riAll),Math.max(...riAll)]:null,riKm:per,
+    moonNear:moonNear==null?null:Math.round(moonNear),moonKind,phase:+ill.phase.toFixed(3),spr:H.spring(ill.phase),
+    alt:alts.length?[Math.round(Math.min(...alts)),Math.round(Math.max(...alts))]:null,
+    wind:r1(mean(ws)),cloud:r1(mean(cl)),p:r1(mean(ps)),pspan:r1(mean(sp)),
+    dQuiet:mf?mf.dQuiet:null,fl:mf?mf.fl:null,mimAbove:mf?mf.above:null,mimBase:mf?mf.base:null,wxOk:!!wx};}
+function chips(sn){const c=[];if(!sn)return c;
+  if(sn.ri)c.push('🌊 run-in '+H.fmtRi(sn.ri[0])+' → '+H.fmtRi(sn.ri[1])+' after the turn (km-by-km)');
+  if(sn.moonNear!=null)c.push('🌙 moon '+(sn.moonNear<=75?(sn.moonKind==='over'?'overhead':'underfoot')+' within '+(sn.moonNear<=5?'the session':Math.round(sn.moonNear)+' min'):'transit '+Math.round(sn.moonNear/60*10)/10+' h away'));
+  if(sn.spr!=null)c.push('🌓 springs '+(sn.spr>=0?'building':'easing')+' ('+Math.abs(sn.spr).toFixed(0)+' d to new/full)');
+  if(sn.dQuiet!=null)c.push('💧 '+(sn.dQuiet<0.5?'fresh running':'~'+Math.round(sn.dQuiet)+' d since the last fresh')+(sn.mimAbove!=null?' · Mimdale '+(sn.mimAbove>=0?'+':'')+sn.mimAbove.toFixed(2)+' m vs base':''));
+  if(sn.fl&&sn.fl.kind!=='none')c.push('🌧 '+sn.fl.kind+' flood peak '+sn.fl.peak+' m, '+Math.round(sn.fl.dPeak)+' d ago');
+  else if(sn.fl)c.push('🌧 no flood/runoff in the app\'s flood-cycle window');
+  if(sn.p!=null)c.push('🧭 '+Math.round(sn.p)+' hPa'+(sn.pspan!=null?', 72 h span '+sn.pspan.toFixed(0)+' hPa':''));
+  if(sn.alt)c.push('☀ sun '+sn.alt[0]+'…'+sn.alt[1]+'°');
+  if(sn.wind!=null)c.push('💨 '+Math.round(sn.wind)+' km/h'+(sn.cloud!=null?', cloud '+Math.round(sn.cloud)+'%':''));
+  if(!sn.wxOk)c.push('⚠ weather unavailable (offline?) — pressure/wind not recorded');
+  return c;}
+/* ---- list ---- */
+function lmName(km,line){const L=BT.LANDMARKS.filter(l=>Math.abs(l.km-km)<0.03&&(!GEN||(l.line||'M')===(line||'M')))[0];return L?L.name:null;}
+function render(){const L=H.store.load().filter(e=>e.sys===SYS).sort((a,b)=>b.start-a.start);
+  $('hbCount').textContent=L.length?'· '+L.length+' tagged':'';
+  const conf=H.confOf(L.length);
+  $('hbSum').innerHTML=L.length?`Pattern confidence: <b>${conf.lab}</b> (${L.length} tagged session${L.length>1?'s':''}; low with 1, medium 2–4, strong at 5+). Matching windows get a 🔥 badge in <b>Bite times</b> and a modest score nudge (up to +${Math.round(7*conf.k)}).`
+   :'No hot bites tagged yet. Add one below (or tap ☆ on a logged session) and Bite times will start flagging windows that match.';
+  $('hbList').innerHTML=L.map(e=>{const a=e.names&&e.names[0],b=e.names&&e.names[1];const reach=(a&&b&&a!==b?esc(a)+' → '+esc(b):esc(a||b||''))+` <span class="mut">(km ${e.kmLo.toFixed(1)}${e.kmHi!==e.kmLo?'–'+e.kmHi.toFixed(1):''})</span>`;
+    return `<div class="hbitem"><div class="hbt">🔥 <b>${fD(e.start)} ${fT(e.start)}–${fT(e.end)}</b> · ${reach}${e.sid?' <span class="ctag">from log</span>':''}</div>
+      <div class="hbchips">${chips(e.snap).map(x=>'<span>'+esc(x)+'</span>').join('')}</div>${e.note?`<div class="mut">${esc(e.note)}</div>`:''}
+      <div class="row" style="margin-top:6px"><button class="sm" data-hbgo="${e.id}">🎣 See Bite times here</button><button class="sm" data-hbre="${e.id}">↻ Re-snapshot</button><button class="sm" data-hbrm="${e.id}">🗑 Remove</button></div></div>`;}).join('');
+  $('hbList').querySelectorAll('[data-hbrm]').forEach(b=>b.onclick=()=>{if(confirm('Remove this hot-bite tag?'))H.remove(b.dataset.hbrm);});
+  $('hbList').querySelectorAll('[data-hbre]').forEach(b=>b.onclick=async()=>{const e=H.store.load().find(x=>x.id===b.dataset.hbre);if(!e)return;b.disabled=true;
+    try{e.snap=await snapshot(e);const a=H.store.load();a[a.findIndex(x=>x.id===e.id)]=e;H.store.save(a);}catch(err){console.error(err);msg('⚠ '+err.message);}b.disabled=false;});
+  $('hbList').querySelectorAll('[data-hbgo]').forEach(b=>b.onclick=()=>{const e=H.store.load().find(x=>x.id===b.dataset.hbgo);if(!e||!FT.biteGo)return;
+    const km=+((e.kmLo+e.kmHi)/2).toFixed(2),p=ptAt(km,e.line),day=new Date().toISOString().slice(0,10);
+    const today=new Intl.DateTimeFormat('en-CA',{timeZone:TZ}).format(new Date());
+    FT.biteGo(Object.assign({name:(lmName(km,e.line)||'km '+km.toFixed(1))+' — '+(GEN?FT.SYSSHORT:'Baffle Ck'),lat:p[0],lng:p[1],tz:TZ,baffleKm:km},GEN?{baffleLine:e.line||'M',sys:SYS}:(e.line&&e.line!=='B'?{baffleLine:e.line}:{})),today);FT.showTab('bite');});}
+function msg(h,ok){const m=$('hbMsg');m.innerHTML=h;m.className='mut'+(ok?' hbok':'');}
+/* ---- add a (past) hot session ---- */
+function fillSpots(){const L=BT.LANDMARKS,opt=(l,i)=>`<option value="${i}">${l.custom?'★ ':''}${esc(l.name)} (${l.km.toFixed(1)} km${GEN&&l.line&&l.line!=='M'?' '+esc(l.line):''})</option>`;
+  const h='<option value="">— pick a spot —</option>'+L.map((l,i)=>[l,i]).sort((a,b)=>a[0].km-b[0].km).map(x=>opt(x[0],x[1])).join('');
+  const k=$('hbFrom').value,k2=$('hbTo').value;$('hbFrom').innerHTML=h;$('hbTo').innerHTML=h;$('hbFrom').value=k;$('hbTo').value=k2;}
+function openForm(){const now=Math.floor(Date.now()/Q)*Q;$('hbForm').hidden=false;
+  if(!$('hbS0').value){$('hbS0').value=toLocalInput(now-3*3600e3);$('hbS1').value=toLocalInput(now);}
+  fillSpots();msg('');}
+async function saveForm(){
+  const s=fromLocalInput($('hbS0').value),e=fromLocalInput($('hbS1').value),a=$('hbFrom').value,b=$('hbTo').value;
+  if(s==null||e==null||e<=s)return msg('⚠ Set a start and a later end time.');
+  if(e>Date.now()+5*60e3)return msg('⚠ The end time is in the future.');
+  if(e-s>16*3600e3)return msg('⚠ Sessions are limited to 16 h.');
+  if(a===''&&b==='')return msg('⚠ Pick at least one spot (use the same spot twice for a single spot).');
+  const A=BT.LANDMARKS[+(a!==''?a:b)],B=BT.LANDMARKS[+(b!==''?b:a)];
+  if(GEN&&(A.line||'M')!==(B.line||'M'))return msg('⚠ Both spots must be on the same creek line.');
+  if(!GEN&&(A.line||'B')!==(B.line||'B'))return msg('⚠ Both spots must be on the same line (main creek or the same side creek).');
+  const kmLo=Math.min(A.km,B.km),kmHi=Math.max(A.km,B.km),line=(A.line&&A.line!=='B'&&A.line!=='M')?A.line:(GEN?(A.line||'M'):null);
+  $('hbSave').disabled=true;msg('<span class="spin"></span> Taking the snapshot (tide model, moon, gauges, pressure)…');
+  try{const ent={id:rid(),v:1,sys:SYS,line:line||null,kmLo,kmHi,start:s,end:e,names:[A.name,B.name],note:$('hbNote').value.trim().slice(0,200),created:Date.now()};
+    ent.snap=await snapshot(ent);H.add(ent);$('hbForm').hidden=true;$('hbNote').value='';
+    msg('🔥 Saved on this phone. '+chips(ent.snap).slice(0,4).map(esc).join(' · '),true);FT.biteRefreshIfBaffle&&FT.biteRefreshIfBaffle();}
+  catch(err){console.error(err);msg('⚠ Couldn’t take the snapshot: '+esc(err.message||err));}
+  $('hbSave').disabled=false;}
+/* tag a logged catch-log session (phone only; the session record itself is not changed) */
+async function tagSession(s,btn){
+  if(!s||s.end==null)return;const ex=H.store.load().find(e=>e.sid===s.id);
+  if(ex){if(confirm('Remove the 🔥 hot-bite tag from this session?'))H.removeSid(s.id);return;}
+  const sp=s.spot;if(!sp||sp.km==null){alert('This session has no creek spot (off-channel), so the tide-stage snapshot can’t be taken. Hot-bite tags need a creek spot.');return;}
+  if(btn)btn.disabled=true;
+  try{const ent={id:rid(),v:1,sid:s.id,sys:sp.sys||SYS,line:(sp.line&&sp.line!=='B'&&sp.line!=='M')?sp.line:(GEN?(sp.line||'M'):null),kmLo:+(sp.km-0.5).toFixed(2),kmHi:+(sp.km+0.5).toFixed(2),start:s.start,end:s.end,names:[sp.name||null,null],note:'',created:Date.now()};
+    if(ent.sys!==SYS){alert('Switch to that river system first, then tag the session.');if(btn)btn.disabled=false;return;}
+    ent.snap=await snapshot(Object.assign({},ent,{kmLo:sp.km,kmHi:sp.km}));H.add(ent);msg('🔥 Session tagged on this phone.',true);}
+  catch(err){console.error(err);alert('Couldn’t take the snapshot: '+(err.message||err));}
+  if(btn)btn.disabled=false;}
+$('hbAdd').onclick=openForm;$('hbCancel').onclick=()=>{$('hbForm').hidden=true;};$('hbSave').onclick=saveForm;
+if(FT.spots)FT.spots.onChange.push(()=>{fillSpots();render();});
+H.onChange.push(()=>{render();if(FT.catchLog&&FT.catchLog.reload)FT.catchLog.reload();});
+FT.onTab.push(t=>{if(t==='log')render();});
+FT.hot={snapshot,tagSession,render,openForm,saveForm,chips};
+render();if(FT.catchLog&&FT.catchLog.reload)FT.catchLog.reload();
+document.body.dataset.hotReady='1';
 })();
 </script>
 <script type="text/ft-deferred">/* ===================== Map tab ===================== */

@@ -1,0 +1,10 @@
+.hbform{margin-top:10px;padding:10px;border:1px solid #2b5157;border-radius:10px;background:#0d1f22}
+.hbform[hidden]{display:none}
+.hbitem{margin-top:10px;padding:10px;border:1px solid #6a3a1a;border-radius:12px;background:#1d1510}
+.hbt{font-size:.95rem}
+.hbchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.hbchips span{font-size:.76rem;background:#2a1f16;border:1px solid #6a4a2a;color:#ffd9a8;border-radius:999px;padding:2px 8px}
+.hbok{color:#ffd9a8}
+.hotb{margin:4px 0 6px;padding:5px 8px;border-radius:8px;background:#3a2410;border:1px solid #c9741f;color:#ffd9a8;font-size:.85rem;font-weight:600}
+.hotb span{font-weight:400}
+.hotb small{display:block;font-weight:400;color:#e8c9a0;margin-top:2px}

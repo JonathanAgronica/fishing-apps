@@ -1,12 +1,12 @@
 {
- "generated_aest": "2026-12-07T03:42+10:00",
+ "generated_aest": "2026-12-07T04:44+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 65.5,
+   "span_days": 65.6,
    "base": 0.96,
    "level": 0.95,
    "kind": "none",
@@ -82,7 +82,7 @@
    "onset_aest": "2026-11-27 09:50",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 9.7
+   "day": 9.8
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -153,7 +153,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 42.7
+   "day": 42.8
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -168,7 +168,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 45.8
+   "day": 45.9
   },
   "mary-river": {
    "gauge": "540686",
@@ -209,7 +209,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 20.3
+   "day": 20.4
   },
   "pine-river": {
    "gauge": "540412",
@@ -224,7 +224,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 31.6
+   "day": 31.7
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -239,7 +239,7 @@
    "onset_aest": "2026-11-16 17:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 20.4
+   "day": 20.5
   },
   "saltwater-creek": {
    "gauge": "540741",
@@ -254,7 +254,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 21.2
+   "day": 21.3
   }
  },
  "alerts": []

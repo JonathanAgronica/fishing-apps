@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-06T15:47+10:00",
+ "generated_aest": "2026-12-06T16:40+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -82,7 +82,7 @@
    "onset_aest": "2026-11-27 09:50",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 9.2
+   "day": 9.3
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -112,7 +112,7 @@
    "onset_aest": "2026-12-01 17:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.9
+   "day": 5.0
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -153,7 +153,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 42.2
+   "day": 42.3
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -168,7 +168,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 45.3
+   "day": 45.4
   },
   "mary-river": {
    "gauge": "540686",
@@ -209,7 +209,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 19.8
+   "day": 19.9
   },
   "pine-river": {
    "gauge": "540412",
@@ -224,7 +224,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 31.1
+   "day": 31.2
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -239,7 +239,7 @@
    "onset_aest": "2026-11-16 17:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 19.9
+   "day": 20.0
   },
   "saltwater-creek": {
    "gauge": "540741",
@@ -254,7 +254,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 20.7
+   "day": 20.8
   }
  },
  "alerts": []

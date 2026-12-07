@@ -1,12 +1,12 @@
 {
- "generated_aest": "2026-12-07T12:45+10:00",
+ "generated_aest": "2026-12-07T13:46+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 65.9,
+   "span_days": 66.0,
    "base": 0.96,
    "level": 0.94,
    "kind": "none",
@@ -82,7 +82,7 @@
    "onset_aest": "2026-11-27 09:50",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.1
+   "day": 10.2
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -194,7 +194,7 @@
    "onset_aest": "2026-11-16 14:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 20.9
+   "day": 21.0
   },
   "noosa-river": {
    "gauge": "540774",
@@ -224,7 +224,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 32.0
+   "day": 32.1
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -239,7 +239,7 @@
    "onset_aest": "2026-11-16 17:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 20.8
+   "day": 20.9
   },
   "saltwater-creek": {
    "gauge": "540741",

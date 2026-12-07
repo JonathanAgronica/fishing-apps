@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-08T06:46+10:00",
+ "generated_aest": "2026-12-08T07:41+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -26,7 +26,7 @@
    "onset_aest": "2026-10-25 08:27",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 43.9
+   "day": 44.0
   },
   "burnett-river": {
    "gauge": "539153",
@@ -52,7 +52,7 @@
    "onset_aest": "2026-11-27 13:34",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.7
+   "day": 10.8
   },
   "burrum-river": {
    "gauge": "040907",
@@ -93,7 +93,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.8
+   "day": 10.9
   },
   "elliott-river": {
    "gauge": "539060",
@@ -108,7 +108,7 @@
    "onset_aest": "2026-12-01 16:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 6.6
+   "day": 6.7
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -123,7 +123,7 @@
    "onset_aest": "2026-12-07 22:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 0.3
+   "day": 0.4
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -209,7 +209,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 21.4
+   "day": 21.5
   },
   "pine-river": {
    "gauge": "540412",

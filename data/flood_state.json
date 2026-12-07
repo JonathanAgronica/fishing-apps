@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-07T19:42+10:00",
+ "generated_aest": "2026-12-07T20:44+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -78,7 +78,7 @@
    "onset_aest": "2026-11-27 09:50",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.4
+   "day": 10.5
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -134,7 +134,7 @@
    "onset_aest": "2026-11-27 06:31",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.5
+   "day": 10.6
   },
   "kolan-river": {
    "gauge": "539205",
@@ -190,7 +190,7 @@
    "onset_aest": "2026-11-16 14:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 21.2
+   "day": 21.3
   },
   "noosa-river": {
    "gauge": "540774",
@@ -220,7 +220,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 32.3
+   "day": 32.4
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -235,7 +235,7 @@
    "onset_aest": "2026-11-16 17:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 21.1
+   "day": 21.2
   },
   "saltwater-creek": {
    "gauge": "540741",

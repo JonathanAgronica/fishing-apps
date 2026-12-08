@@ -1,12 +1,12 @@
 {
- "generated_aest": "2026-12-09T03:49+10:00",
+ "generated_aest": "2026-12-09T04:46+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 67.5,
+   "span_days": 67.6,
    "base": 0.95,
    "level": 0.92,
    "kind": "none",
@@ -78,7 +78,7 @@
    "onset_aest": "2026-12-07 22:20",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.2
+   "day": 1.3
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -123,7 +123,7 @@
    "onset_aest": "2026-12-07 22:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.2
+   "day": 1.3
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -164,7 +164,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 47.8
+   "day": 47.9
   },
   "mary-river": {
    "gauge": "540686",
@@ -190,7 +190,7 @@
    "onset_aest": "2026-11-16 13:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 22.6
+   "day": 22.7
   },
   "noosa-river": {
    "gauge": "540774",
@@ -205,7 +205,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 22.3
+   "day": 22.4
   },
   "pine-river": {
    "gauge": "540412",
@@ -220,7 +220,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 33.6
+   "day": 33.7
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -250,7 +250,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 23.2
+   "day": 23.3
   }
  },
  "alerts": []

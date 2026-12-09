@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-09T19:43+10:00",
+ "generated_aest": "2026-12-09T20:40+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -138,7 +138,7 @@
    "onset_aest": "2026-12-07 21:36",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.9
+   "day": 2.0
   },
   "kolan-river": {
    "gauge": "539205",
@@ -218,7 +218,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 34.3
+   "day": 34.4
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -233,7 +233,7 @@
    "onset_aest": "2026-11-16 17:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 23.1
+   "day": 23.2
   },
   "saltwater-creek": {
    "gauge": "540741",

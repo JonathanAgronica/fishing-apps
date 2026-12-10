@@ -1,21 +1,21 @@
 {
- "generated_aest": "2026-12-11T06:41+10:00",
+ "generated_aest": "2026-12-11T07:39+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 69.6,
+   "span_days": 69.7,
    "base": 0.94,
-   "level": 1.1,
+   "level": 1.13,
    "kind": "light",
    "peak": 4.68,
    "peak_aest": "2026-10-30 14:00",
    "onset_aest": "2026-10-25 16:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 46.6
+   "day": 46.7
   },
   "brisbane-river": {
    "gauge": "540199",
@@ -30,7 +30,7 @@
    "onset_aest": "2026-10-25 08:27",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 46.9
+   "day": 47.0
   },
   "burnett-river": {
    "gauge": "539153",
@@ -82,7 +82,7 @@
    "onset_aest": "2026-12-07 22:20",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.3
+   "day": 3.4
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -97,7 +97,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 13.8
+   "day": 13.9
   },
   "elliott-river": {
    "gauge": "539060",
@@ -112,7 +112,7 @@
    "onset_aest": "2026-12-01 16:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 9.6
+   "day": 9.7
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -127,7 +127,7 @@
    "onset_aest": "2026-12-07 22:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.3
+   "day": 3.4
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -157,7 +157,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 46.8
+   "day": 46.9
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -198,7 +198,7 @@
    "onset_aest": "2026-11-16 11:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 24.8
+   "day": 24.9
   },
   "noosa-river": {
    "gauge": "540774",
@@ -213,7 +213,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 24.4
+   "day": 24.5
   },
   "pine-river": {
    "gauge": "540412",
@@ -258,7 +258,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 25.3
+   "day": 25.4
   }
  },
  "alerts": []

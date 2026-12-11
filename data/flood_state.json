@@ -1,21 +1,21 @@
 {
- "generated_aest": "2026-12-11T21:42+10:00",
+ "generated_aest": "2026-12-11T22:44+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 70.2,
+   "span_days": 70.3,
    "base": 0.94,
-   "level": 1.21,
+   "level": 1.2,
    "kind": "light",
    "peak": 4.68,
    "peak_aest": "2026-10-30 14:00",
    "onset_aest": "2026-10-25 16:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 47.2
+   "day": 47.3
   },
   "brisbane-river": {
    "gauge": "540199",
@@ -91,7 +91,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 14.4
+   "day": 14.5
   },
   "elliott-river": {
    "gauge": "539060",
@@ -106,7 +106,7 @@
    "onset_aest": "2026-12-01 16:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.2
+   "day": 10.3
   },
   "freshwater-creek": {
    "gauge": "540658",

@@ -1,14 +1,14 @@
 {
- "generated_aest": "2026-12-12T03:49+10:00",
+ "generated_aest": "2026-12-12T04:46+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 70.5,
+   "span_days": 70.6,
    "base": 0.94,
-   "level": 1.16,
+   "level": 1.15,
    "kind": "light",
    "peak": 4.68,
    "peak_aest": "2026-10-30 14:00",
@@ -56,7 +56,7 @@
    "onset_aest": "2026-11-25 14:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 16.5
+   "day": 16.6
   },
   "burrum-river": {
    "gauge": "040907",
@@ -121,7 +121,7 @@
    "onset_aest": "2026-12-07 22:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.2
+   "day": 4.3
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -151,7 +151,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 47.7
+   "day": 47.8
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -166,7 +166,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 50.8
+   "day": 50.9
   },
   "mary-river": {
    "gauge": "540686",
@@ -192,7 +192,7 @@
    "onset_aest": "2026-11-13 13:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 28.6
+   "day": 28.7
   },
   "noosa-river": {
    "gauge": "540774",
@@ -207,7 +207,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 25.3
+   "day": 25.4
   },
   "pine-river": {
    "gauge": "540412",
@@ -222,7 +222,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 36.6
+   "day": 36.7
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -252,7 +252,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 26.2
+   "day": 26.3
   }
  },
  "alerts": []

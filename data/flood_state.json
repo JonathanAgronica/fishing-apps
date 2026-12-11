@@ -1,12 +1,12 @@
 {
- "generated_aest": "2026-12-11T15:51+10:00",
+ "generated_aest": "2026-12-11T16:45+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 70.0,
+   "span_days": 70.1,
    "base": 0.94,
    "level": 1.24,
    "kind": "light",
@@ -56,7 +56,7 @@
    "onset_aest": "2026-11-25 14:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 16.0
+   "day": 16.1
   },
   "burrum-river": {
    "gauge": "040907",
@@ -72,17 +72,11 @@
   "cabbage-tree-creek": {
    "gauge": "540122",
    "gauge_name": "Cabbage Tree Creek at Zillmere (Pineapple St)",
-   "known": true,
+   "kind": "stale",
+   "known": false,
    "span_days": 66.3,
-   "base": 9.22,
-   "level": 9.3,
-   "kind": "light",
-   "peak": 10.58,
-   "peak_aest": "2026-12-07 23:30",
-   "onset_aest": "2026-12-07 22:20",
-   "peak_at_record_start": false,
-   "phase": "runoff",
-   "day": 3.7
+   "phase": null,
+   "day": null
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -127,7 +121,7 @@
    "onset_aest": "2026-12-07 22:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.7
+   "day": 3.8
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -157,7 +151,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 47.2
+   "day": 47.3
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -172,7 +166,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 50.3
+   "day": 50.4
   },
   "mary-river": {
    "gauge": "540686",
@@ -198,7 +192,7 @@
    "onset_aest": "2026-11-13 13:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 28.1
+   "day": 28.2
   },
   "noosa-river": {
    "gauge": "540774",
@@ -213,7 +207,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 24.8
+   "day": 24.9
   },
   "pine-river": {
    "gauge": "540412",
@@ -258,7 +252,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 25.7
+   "day": 25.8
   }
  },
  "alerts": []

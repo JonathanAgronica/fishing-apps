@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-12T09:51+10:00",
+ "generated_aest": "2026-12-12T09:57+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -91,7 +91,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 14.9
+   "day": 15.0
   },
   "elliott-river": {
    "gauge": "539060",

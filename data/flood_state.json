@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-13T03:43+10:00",
+ "generated_aest": "2026-12-13T04:39+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -8,7 +8,7 @@
    "known": true,
    "span_days": 71.5,
    "base": 0.94,
-   "level": 1.18,
+   "level": 1.17,
    "kind": "light",
    "peak": 4.68,
    "peak_aest": "2026-10-30 14:00",
@@ -56,7 +56,7 @@
    "onset_aest": "2026-11-25 14:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 17.5
+   "day": 17.6
   },
   "burrum-river": {
    "gauge": "040907",
@@ -121,7 +121,7 @@
    "onset_aest": "2026-12-07 22:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 5.2
+   "day": 5.3
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -151,7 +151,7 @@
    "onset_aest": "2026-10-25 10:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 48.7
+   "day": 48.8
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -166,7 +166,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 51.8
+   "day": 51.9
   },
   "mary-river": {
    "gauge": "540686",
@@ -192,7 +192,7 @@
    "onset_aest": "2026-11-13 10:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 29.7
+   "day": 29.8
   },
   "noosa-river": {
    "gauge": "540774",
@@ -207,7 +207,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 26.3
+   "day": 26.4
   },
   "pine-river": {
    "gauge": "540412",
@@ -222,7 +222,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 37.6
+   "day": 37.7
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -252,7 +252,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 27.2
+   "day": 27.3
   }
  },
  "alerts": []

@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-12T09:57+10:00",
+ "generated_aest": "2026-12-12T10:46+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -15,7 +15,7 @@
    "onset_aest": "2026-10-25 16:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 47.7
+   "day": 47.8
   },
   "brisbane-river": {
    "gauge": "540199",
@@ -30,7 +30,7 @@
    "onset_aest": "2026-10-25 09:01",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 48.0
+   "day": 48.1
   },
   "burnett-river": {
    "gauge": "539153",
@@ -106,7 +106,7 @@
    "onset_aest": "2026-12-01 16:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.7
+   "day": 10.8
   },
   "freshwater-creek": {
    "gauge": "540658",

@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-12T19:39+10:00",
+ "generated_aest": "2026-12-12T20:39+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -30,7 +30,7 @@
    "onset_aest": "2026-10-25 09:01",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 48.4
+   "day": 48.5
   },
   "burnett-river": {
    "gauge": "539153",
@@ -136,7 +136,7 @@
    "onset_aest": "2026-12-07 21:35",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.9
+   "day": 5.0
   },
   "kolan-river": {
    "gauge": "539205",
@@ -222,7 +222,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 37.3
+   "day": 37.4
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -237,7 +237,7 @@
    "onset_aest": "2026-11-16 16:55",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 26.1
+   "day": 26.2
   },
   "saltwater-creek": {
    "gauge": "540741",

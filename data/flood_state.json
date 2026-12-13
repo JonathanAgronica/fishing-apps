@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-14T01:44+10:00",
+ "generated_aest": "2026-12-14T02:44+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -8,7 +8,7 @@
    "known": true,
    "span_days": 72.5,
    "base": 0.94,
-   "level": 1.1,
+   "level": 1.09,
    "kind": "light",
    "peak": 4.68,
    "peak_aest": "2026-10-30 14:00",
@@ -91,7 +91,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 16.6
+   "day": 16.7
   },
   "elliott-river": {
    "gauge": "539060",
@@ -121,7 +121,7 @@
    "onset_aest": "2026-12-07 22:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 6.1
+   "day": 6.2
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -160,7 +160,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 52.7
+   "day": 52.8
   },
   "mary-river": {
    "gauge": "540686",
@@ -201,7 +201,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 27.2
+   "day": 27.3
   },
   "pine-river": {
    "gauge": "540412",
@@ -246,7 +246,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 28.1
+   "day": 28.2
   }
  },
  "alerts": []

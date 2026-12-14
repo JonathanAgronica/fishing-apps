@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-14T09:48+10:00",
+ "generated_aest": "2026-12-14T10:43+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -15,7 +15,7 @@
    "onset_aest": "2026-10-25 16:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 49.7
+   "day": 49.8
   },
   "brisbane-river": {
    "gauge": "540199",
@@ -30,13 +30,13 @@
    "onset_aest": "2026-10-25 09:01",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 50.0
+   "day": 50.1
   },
   "burnett-river": {
    "gauge": "539153",
    "gauge_name": "Burnett River at Branyan (Woongarra PS)",
    "known": true,
-   "span_days": 71.9,
+   "span_days": 72.0,
    "base": 3.41,
    "level": 4.0,
    "kind": "none",
@@ -47,7 +47,7 @@
    "gauge": "540242",
    "gauge_name": "Burpengary Creek at Burpengary (Dale St)",
    "known": true,
-   "span_days": 71.9,
+   "span_days": 72.0,
    "base": 3.54,
    "level": 3.49,
    "kind": "light",
@@ -62,7 +62,7 @@
    "gauge": "040907",
    "gauge_name": "Burrum River at Howard",
    "known": true,
-   "span_days": 71.9,
+   "span_days": 72.0,
    "base": 4.81,
    "level": 4.81,
    "kind": "none",
@@ -91,7 +91,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 16.9
+   "day": 17.0
   },
   "elliott-river": {
    "gauge": "539060",
@@ -106,7 +106,7 @@
    "onset_aest": "2026-12-01 16:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 12.7
+   "day": 12.8
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -127,7 +127,7 @@
    "gauge": "540478",
    "gauge_name": "Kedron Brook at Gordon Park (McCord St)",
    "known": true,
-   "span_days": 70.9,
+   "span_days": 71.4,
    "base": 7.31,
    "level": 7.29,
    "kind": "light",
@@ -166,7 +166,7 @@
    "gauge": "540686",
    "gauge_name": "Mary River at Owanyilla",
    "known": true,
-   "span_days": 71.8,
+   "span_days": 71.9,
    "base": 2.0,
    "level": 1.95,
    "kind": "none",
@@ -192,7 +192,7 @@
    "gauge": "540774",
    "gauge_name": "Kin Kin Creek at Wahpunga Lane",
    "known": true,
-   "span_days": 71.7,
+   "span_days": 71.9,
    "base": 0.05,
    "level": 0.05,
    "kind": "light",
@@ -207,7 +207,7 @@
    "gauge": "540412",
    "gauge_name": "North Pine River at Youngs Crossing",
    "known": true,
-   "span_days": 71.5,
+   "span_days": 71.6,
    "base": 0.81,
    "level": 0.81,
    "kind": "light",
@@ -237,7 +237,7 @@
    "gauge": "540741",
    "gauge_name": "Saltwater Creek at Deception Bay (Major St)",
    "known": true,
-   "span_days": 71.7,
+   "span_days": 72.0,
    "base": 0.3,
    "level": 0.3,
    "kind": "light",

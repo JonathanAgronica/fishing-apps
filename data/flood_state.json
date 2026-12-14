@@ -1,12 +1,12 @@
 {
- "generated_aest": "2026-12-14T22:49+10:00",
+ "generated_aest": "2026-12-14T23:41+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 73.3,
+   "span_days": 73.4,
    "base": 0.93,
    "level": 1.04,
    "kind": "light",
@@ -56,7 +56,7 @@
    "onset_aest": "2026-11-25 14:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 19.3
+   "day": 19.4
   },
   "burrum-river": {
    "gauge": "040907",
@@ -82,7 +82,7 @@
    "onset_aest": "2026-12-07 22:20",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 7.0
+   "day": 7.1
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -127,7 +127,7 @@
    "onset_aest": "2026-12-07 22:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 7.0
+   "day": 7.1
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -166,7 +166,7 @@
    "onset_aest": "2026-10-22 07:47",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 53.6
+   "day": 53.7
   },
   "mary-river": {
    "gauge": "540686",
@@ -192,7 +192,7 @@
    "onset_aest": "2026-11-13 08:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 31.6
+   "day": 31.7
   },
   "noosa-river": {
    "gauge": "540774",
@@ -207,7 +207,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 28.1
+   "day": 28.2
   },
   "pine-river": {
    "gauge": "540412",
@@ -222,7 +222,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 39.4
+   "day": 39.5
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -237,7 +237,7 @@
    "onset_aest": "2026-11-16 16:55",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 28.2
+   "day": 28.3
   },
   "saltwater-creek": {
    "gauge": "540741",
@@ -252,7 +252,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 29.0
+   "day": 29.1
   }
  },
  "alerts": []

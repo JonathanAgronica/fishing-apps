@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-18T13:45+10:00",
+ "generated_aest": "2026-12-18T14:46+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -82,7 +82,7 @@
    "onset_aest": "2026-12-07 22:20",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.6
+   "day": 10.7
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -97,7 +97,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 21.1
+   "day": 21.2
   },
   "elliott-river": {
    "gauge": "539060",
@@ -112,7 +112,7 @@
    "onset_aest": "2026-12-01 15:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 16.9
+   "day": 17.0
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -127,7 +127,7 @@
    "onset_aest": "2026-12-07 22:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.6
+   "day": 10.7
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -142,7 +142,7 @@
    "onset_aest": "2026-12-16 23:04",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.6
+   "day": 1.7
   },
   "kolan-river": {
    "gauge": "539205",
@@ -209,7 +209,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 31.7
+   "day": 31.8
   },
   "pine-river": {
    "gauge": "540412",
@@ -254,7 +254,7 @@
    "onset_aest": "2026-11-15 22:22",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 32.6
+   "day": 32.7
   }
  },
  "alerts": []

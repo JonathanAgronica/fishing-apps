@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-20T20:44+10:00",
+ "generated_aest": "2026-12-20T21:37+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -112,7 +112,7 @@
    "onset_aest": "2026-11-30 13:05",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 20.3
+   "day": 20.4
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -127,7 +127,7 @@
    "onset_aest": "2026-12-18 17:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.1
+   "day": 2.2
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -172,7 +172,7 @@
    "onset_aest": "2026-10-22 07:42",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 59.5
+   "day": 59.6
   },
   "mary-river": {
    "gauge": "540686",
@@ -213,7 +213,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 34.0
+   "day": 34.1
   },
   "pine-river": {
    "gauge": "540412",

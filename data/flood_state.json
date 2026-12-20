@@ -1,12 +1,12 @@
 {
- "generated_aest": "2026-12-20T13:42+10:00",
+ "generated_aest": "2026-12-20T14:45+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 78.9,
+   "span_days": 79.0,
    "base": 0.93,
    "level": 0.93,
    "kind": "light",
@@ -82,7 +82,7 @@
    "onset_aest": "2026-12-17 03:46",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.4
+   "day": 3.5
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -97,7 +97,7 @@
    "onset_aest": "2026-11-27 11:05",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 23.1
+   "day": 23.2
   },
   "elliott-river": {
    "gauge": "539060",
@@ -127,7 +127,7 @@
    "onset_aest": "2026-12-18 17:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.8
+   "day": 1.9
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -142,7 +142,7 @@
    "onset_aest": "2026-12-16 23:08",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.6
+   "day": 3.7
   },
   "kolan-river": {
    "gauge": "539205",
@@ -213,7 +213,7 @@
    "onset_aest": "2026-11-16 19:59",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 33.7
+   "day": 33.8
   },
   "pine-river": {
    "gauge": "540412",
@@ -258,7 +258,7 @@
    "onset_aest": "2026-12-19 10:36",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.1
+   "day": 1.2
   }
  },
  "alerts": []

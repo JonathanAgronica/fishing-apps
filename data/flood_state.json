@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-22T05:43+10:00",
+ "generated_aest": "2026-12-22T06:38+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -56,7 +56,7 @@
    "onset_aest": "2026-12-18 21:40",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.3
+   "day": 3.4
   },
   "burrum-river": {
    "gauge": "040907",
@@ -82,7 +82,7 @@
    "onset_aest": "2026-12-19 14:13",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.6
+   "day": 2.7
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -97,7 +97,7 @@
    "onset_aest": "2026-12-22 00:10",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 0.2
+   "day": 0.3
   },
   "elliott-river": {
    "gauge": "539060",
@@ -172,7 +172,7 @@
    "onset_aest": "2026-12-21 07:06",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 0.9
+   "day": 1.0
   },
   "mary-river": {
    "gauge": "540686",
@@ -198,7 +198,7 @@
    "onset_aest": "2026-12-20 19:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.4
+   "day": 1.5
   },
   "noosa-river": {
    "gauge": "540774",
@@ -228,7 +228,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 46.7
+   "day": 46.8
   },
   "pumicestone-passage": {
    "gauge": "540533",

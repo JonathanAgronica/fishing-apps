@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-22T04:47+10:00",
+ "generated_aest": "2026-12-22T05:43+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -15,7 +15,7 @@
    "onset_aest": "2026-10-25 16:00",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 57.5
+   "day": 57.6
   },
   "brisbane-river": {
    "gauge": "540199",
@@ -30,7 +30,7 @@
    "onset_aest": "2026-10-25 09:01",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 57.8
+   "day": 57.9
   },
   "burnett-river": {
    "gauge": "539153",
@@ -127,7 +127,7 @@
    "onset_aest": "2026-12-19 06:27",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.9
+   "day": 3.0
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -142,7 +142,7 @@
    "onset_aest": "2026-12-19 06:10",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.9
+   "day": 3.0
   },
   "kolan-river": {
    "gauge": "539205",
@@ -157,7 +157,7 @@
    "onset_aest": "2026-10-25 09:18",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 57.8
+   "day": 57.9
   },
   "maroochy-river": {
    "gauge": "540222",

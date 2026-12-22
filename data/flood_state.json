@@ -1,14 +1,14 @@
 {
- "generated_aest": "2026-12-22T10:42+10:00",
+ "generated_aest": "2026-12-22T11:45+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 80.8,
+   "span_days": 80.9,
    "base": 0.93,
-   "level": 1.06,
+   "level": 1.05,
    "kind": "light",
    "peak": 4.68,
    "peak_aest": "2026-10-30 14:00",
@@ -56,7 +56,7 @@
    "onset_aest": "2026-12-22 02:48",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 0.3
+   "day": 0.4
   },
   "burrum-river": {
    "gauge": "040907",
@@ -97,7 +97,7 @@
    "onset_aest": "2026-12-22 05:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 0.2
+   "day": 0.3
   },
   "elliott-river": {
    "gauge": "539060",
@@ -142,7 +142,7 @@
    "onset_aest": "2026-12-19 12:34",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.9
+   "day": 3.0
   },
   "kolan-river": {
    "gauge": "539205",
@@ -228,7 +228,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 46.9
+   "day": 47.0
   },
   "pumicestone-passage": {
    "gauge": "540533",

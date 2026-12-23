@@ -1,17 +1,17 @@
 {
- "generated_aest": "2026-12-24T05:38+10:00",
+ "generated_aest": "2026-12-24T06:43+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 82.6,
+   "span_days": 82.7,
    "base": 0.93,
-   "level": 1.93,
+   "level": 1.96,
    "kind": "light",
-   "peak": 1.93,
-   "peak_aest": "2026-12-24 04:00",
+   "peak": 1.96,
+   "peak_aest": "2026-12-24 06:00",
    "onset_aest": "2026-12-23 08:26",
    "peak_at_record_start": false,
    "phase": "runoff",
@@ -56,7 +56,7 @@
    "onset_aest": "2026-12-22 02:48",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.1
+   "day": 2.2
   },
   "burrum-river": {
    "gauge": "040907",
@@ -97,7 +97,7 @@
    "onset_aest": "2026-12-22 05:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.0
+   "day": 2.1
   },
   "elliott-river": {
    "gauge": "539060",
@@ -142,7 +142,7 @@
    "onset_aest": "2026-12-19 12:42",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.7
+   "day": 4.8
   },
   "kolan-river": {
    "gauge": "539205",
@@ -183,7 +183,7 @@
    "onset_aest": "2026-12-23 09:55",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 0.8
+   "day": 0.9
   },
   "mooloolah-river": {
    "gauge": "540345",
@@ -198,7 +198,7 @@
    "onset_aest": "2026-12-21 07:10",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.9
+   "day": 3.0
   },
   "noosa-river": {
    "gauge": "540774",
@@ -213,7 +213,7 @@
    "onset_aest": "2026-12-22 01:58",
    "peak_at_record_start": false,
    "phase": "dirty",
-   "day": 0.4,
+   "day": 0.5,
    "prime_from_aest": "2026-12-30",
    "prime_to_aest": "2027-01-06",
    "entering_prime": false
@@ -231,7 +231,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 48.7
+   "day": 48.8
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -246,7 +246,7 @@
    "onset_aest": "2026-12-22 04:40",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.0
+   "day": 2.1
   },
   "saltwater-creek": {
    "gauge": "540741",

@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-25T02:46+10:00",
+ "generated_aest": "2026-12-25T03:47+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -30,7 +30,7 @@
    "onset_aest": "2026-10-25 09:01",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 60.7
+   "day": 60.8
   },
   "burnett-river": {
    "gauge": "539153",
@@ -131,7 +131,7 @@
    "onset_aest": "2026-12-19 06:33",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 5.8
+   "day": 5.9
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -202,7 +202,7 @@
    "onset_aest": "2026-12-21 07:10",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.8
+   "day": 3.9
   },
   "noosa-river": {
    "gauge": "540774",
@@ -250,7 +250,7 @@
    "onset_aest": "2026-12-22 04:40",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.9
+   "day": 3.0
   },
   "saltwater-creek": {
    "gauge": "540741",
@@ -265,7 +265,7 @@
    "onset_aest": "2026-12-22 01:56",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.0
+   "day": 3.1
   }
  },
  "alerts": []

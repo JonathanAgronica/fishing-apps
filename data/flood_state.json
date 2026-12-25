@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-26T05:46+10:00",
+ "generated_aest": "2026-12-26T06:38+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -30,7 +30,7 @@
    "onset_aest": "2026-10-25 09:50",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 61.8
+   "day": 61.9
   },
   "burnett-river": {
    "gauge": "539153",
@@ -56,7 +56,7 @@
    "onset_aest": "2026-12-22 02:48",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.1
+   "day": 4.2
   },
   "burrum-river": {
    "gauge": "040907",
@@ -101,7 +101,7 @@
    "onset_aest": "2026-12-22 05:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.0
+   "day": 4.1
   },
   "elliott-river": {
    "gauge": "539060",
@@ -206,7 +206,7 @@
    "onset_aest": "2026-12-21 07:10",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.9
+   "day": 5.0
   },
   "noosa-river": {
    "gauge": "540774",
@@ -221,7 +221,7 @@
    "onset_aest": "2026-12-22 01:58",
    "peak_at_record_start": false,
    "phase": "dirty",
-   "day": 2.4,
+   "day": 2.5,
    "prime_from_aest": "2026-12-30",
    "prime_to_aest": "2027-01-06",
    "entering_prime": false
@@ -239,7 +239,7 @@
    "onset_aest": "2026-11-05 12:15",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 50.7
+   "day": 50.8
   },
   "pumicestone-passage": {
    "gauge": "540533",
@@ -254,7 +254,7 @@
    "onset_aest": "2026-12-22 04:40",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 4.0
+   "day": 4.1
   },
   "saltwater-creek": {
    "gauge": "540741",
@@ -269,7 +269,7 @@
    "onset_aest": "2026-12-20 19:26",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 5.4
+   "day": 5.5
   }
  },
  "alerts": []

@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-26T13:42+10:00",
+ "generated_aest": "2026-12-26T14:37+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -71,7 +71,7 @@
    "onset_aest": "2026-12-24 08:06",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.2
+   "day": 2.3
   },
   "cabbage-tree-creek": {
    "gauge": "540122",
@@ -86,7 +86,7 @@
    "onset_aest": "2026-12-19 18:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 6.8
+   "day": 6.9
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -116,7 +116,7 @@
    "onset_aest": "2026-12-22 23:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.6
+   "day": 3.7
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -146,7 +146,7 @@
    "onset_aest": "2026-12-19 12:42",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 7.0
+   "day": 7.1
   },
   "kolan-river": {
    "gauge": "539205",
@@ -161,7 +161,7 @@
    "onset_aest": "2026-12-24 06:09",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.3
+   "day": 2.4
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -176,7 +176,7 @@
    "onset_aest": "2026-12-21 08:36",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 5.2
+   "day": 5.3
   },
   "mary-river": {
    "gauge": "540686",
@@ -191,7 +191,7 @@
    "onset_aest": "2026-12-23 10:38",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.1
+   "day": 3.2
   },
   "mooloolah-river": {
    "gauge": "540345",
@@ -221,7 +221,7 @@
    "onset_aest": "2026-12-22 01:58",
    "peak_at_record_start": false,
    "phase": "dirty",
-   "day": 2.7,
+   "day": 2.8,
    "prime_from_aest": "2026-12-30",
    "prime_to_aest": "2027-01-06",
    "entering_prime": false

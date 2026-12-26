@@ -1,5 +1,5 @@
 {
- "generated_aest": "2026-12-26T16:45+10:00",
+ "generated_aest": "2026-12-26T17:41+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -8,14 +8,14 @@
    "known": true,
    "span_days": 85.1,
    "base": 0.93,
-   "level": 1.85,
+   "level": 1.83,
    "kind": "light",
    "peak": 2.43,
    "peak_aest": "2026-12-25 21:00",
    "onset_aest": "2026-12-23 09:10",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.3
+   "day": 3.4
   },
   "brisbane-river": {
    "gauge": "540199",
@@ -86,7 +86,7 @@
    "onset_aest": "2026-12-19 18:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 6.9
+   "day": 7.0
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -116,7 +116,7 @@
    "onset_aest": "2026-12-22 23:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 3.7
+   "day": 3.8
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -131,7 +131,7 @@
    "onset_aest": "2026-12-19 06:33",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 7.4
+   "day": 7.5
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -161,7 +161,7 @@
    "onset_aest": "2026-12-24 06:09",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.4
+   "day": 2.5
   },
   "maroochy-river": {
    "gauge": "540222",
@@ -176,7 +176,7 @@
    "onset_aest": "2026-12-21 08:36",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 5.3
+   "day": 5.4
   },
   "mary-river": {
    "gauge": "540686",

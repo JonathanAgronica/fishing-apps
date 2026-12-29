@@ -1,12 +1,12 @@
 {
- "generated_aest": "2026-12-30T06:41+10:00",
+ "generated_aest": "2026-12-30T07:39+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
    "gauge": "539132",
    "gauge_name": "Baffle Ck @ Mimdale",
    "known": true,
-   "span_days": 88.6,
+   "span_days": 88.7,
    "base": 0.93,
    "level": 1.19,
    "kind": "light",
@@ -21,22 +21,22 @@
    "gauge": "540199",
    "gauge_name": "Brisbane River at Mt Crosby",
    "known": true,
-   "span_days": 94.6,
+   "span_days": 94.8,
    "base": 6.94,
-   "level": 7.04,
+   "level": 7.03,
    "kind": "light",
    "peak": 7.59,
    "peak_aest": "2026-10-28 02:02",
    "onset_aest": "2026-10-25 10:32",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 65.8
+   "day": 65.9
   },
   "burnett-river": {
    "gauge": "539153",
    "gauge_name": "Burnett River at Branyan (Woongarra PS)",
    "known": true,
-   "span_days": 87.8,
+   "span_days": 87.9,
    "base": 3.67,
    "level": 3.85,
    "kind": "none",
@@ -47,7 +47,7 @@
    "gauge": "540242",
    "gauge_name": "Burpengary Creek at Burpengary (Dale St)",
    "known": true,
-   "span_days": 87.8,
+   "span_days": 87.9,
    "base": 3.54,
    "level": 3.64,
    "kind": "light",
@@ -62,7 +62,7 @@
    "gauge": "040907",
    "gauge_name": "Burrum River at Howard",
    "known": true,
-   "span_days": 87.7,
+   "span_days": 87.9,
    "base": 4.81,
    "level": 4.91,
    "kind": "light",
@@ -71,7 +71,7 @@
    "onset_aest": "2026-12-24 08:06",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 5.9
+   "day": 6.0
   },
   "cabbage-tree-creek": {
    "gauge": "540122",
@@ -86,15 +86,15 @@
    "onset_aest": "2026-12-19 18:05",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.5
+   "day": 10.6
   },
   "caboolture-river": {
    "gauge": "540357",
    "gauge_name": "Caboolture River at Upper Caboolture (Hausman Lane)",
    "known": true,
-   "span_days": 87.8,
+   "span_days": 87.9,
    "base": 0.73,
-   "level": 0.78,
+   "level": 0.77,
    "kind": "light",
    "peak": 6.06,
    "peak_aest": "2026-12-22 09:30",
@@ -116,13 +116,13 @@
    "onset_aest": "2026-12-22 23:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 7.3
+   "day": 7.4
   },
   "freshwater-creek": {
    "gauge": "540658",
    "gauge_name": "Freshwater Creek at Kallangur",
    "known": true,
-   "span_days": 87.6,
+   "span_days": 87.7,
    "base": 0.1,
    "level": 0.15,
    "kind": "light",
@@ -146,7 +146,7 @@
    "onset_aest": "2026-12-19 12:42",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.7
+   "day": 10.8
   },
   "kolan-river": {
    "gauge": "539205",
@@ -163,7 +163,7 @@
    "gauge": "540222",
    "gauge_name": "Eudlo Creek at Eudlo",
    "known": true,
-   "span_days": 87.6,
+   "span_days": 87.7,
    "base": 1.07,
    "level": 1.17,
    "kind": "light",
@@ -172,13 +172,13 @@
    "onset_aest": "2026-12-21 08:36",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 8.9
+   "day": 9.0
   },
   "mary-river": {
    "gauge": "540686",
    "gauge_name": "Mary River at Owanyilla",
    "known": true,
-   "span_days": 87.7,
+   "span_days": 87.8,
    "base": 1.95,
    "level": 2.2,
    "kind": "light",
@@ -187,7 +187,7 @@
    "onset_aest": "2026-12-23 10:38",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 6.8
+   "day": 6.9
   },
   "mooloolah-river": {
    "gauge": "540345",
@@ -208,7 +208,7 @@
    "gauge": "540774",
    "gauge_name": "Kin Kin Creek at Wahpunga Lane",
    "known": true,
-   "span_days": 87.6,
+   "span_days": 87.7,
    "base": 0.05,
    "level": 0.2,
    "kind": "big",
@@ -226,9 +226,9 @@
    "gauge": "540412",
    "gauge_name": "North Pine River at Youngs Crossing",
    "known": true,
-   "span_days": 87.4,
+   "span_days": 87.5,
    "base": 0.81,
-   "level": 0.86,
+   "level": 0.81,
    "kind": "light",
    "peak": 1.51,
    "peak_aest": "2026-11-05 12:52",
@@ -256,7 +256,7 @@
    "gauge": "540741",
    "gauge_name": "Saltwater Creek at Deception Bay (Major St)",
    "known": true,
-   "span_days": 87.7,
+   "span_days": 87.9,
    "base": 0.25,
    "level": 0.4,
    "kind": "light",

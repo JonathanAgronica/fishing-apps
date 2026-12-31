@@ -1,5 +1,5 @@
 {
- "generated_aest": "2027-01-01T01:45+10:00",
+ "generated_aest": "2027-01-01T02:38+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -30,7 +30,7 @@
    "onset_aest": "2026-10-25 10:32",
    "peak_at_record_start": false,
    "phase": null,
-   "day": 67.6
+   "day": 67.7
   },
   "burnett-river": {
    "gauge": "539153",
@@ -56,7 +56,7 @@
    "onset_aest": "2026-12-29 03:48",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 2.9
+   "day": 3.0
   },
   "burrum-river": {
    "gauge": "040907",
@@ -71,7 +71,7 @@
    "onset_aest": "2026-12-24 08:06",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 7.7
+   "day": 7.8
   },
   "cabbage-tree-creek": {
    "gauge": "540122",
@@ -86,7 +86,7 @@
    "onset_aest": "2026-12-31 22:57",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 0.1
+   "day": 0.2
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -116,7 +116,7 @@
    "onset_aest": "2026-12-22 23:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 9.1
+   "day": 9.2
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -146,7 +146,7 @@
    "onset_aest": "2026-12-31 22:54",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 0.1
+   "day": 0.2
   },
   "kolan-river": {
    "gauge": "539205",
@@ -172,7 +172,7 @@
    "onset_aest": "2026-12-21 08:36",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.7
+   "day": 10.8
   },
   "mary-river": {
    "gauge": "540686",
@@ -187,7 +187,7 @@
    "onset_aest": "2026-12-23 10:38",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 8.6
+   "day": 8.7
   },
   "mooloolah-river": {
    "gauge": "540345",
@@ -217,7 +217,7 @@
    "onset_aest": "2026-12-22 01:58",
    "peak_at_record_start": false,
    "phase": "prime",
-   "day": 8.2,
+   "day": 8.3,
    "prime_from_aest": "2026-12-30",
    "prime_to_aest": "2027-01-06",
    "entering_prime": false

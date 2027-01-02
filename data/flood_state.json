@@ -1,5 +1,5 @@
 {
- "generated_aest": "2027-01-02T16:42+10:00",
+ "generated_aest": "2027-01-02T17:37+10:00",
  "rules": "big flood: dirty <4 d, clearing 4-7 d, PRIME 7-14 d, tapering 14-21 d after peak; light flood/runoff: good 0-14 d from onset",
  "systems": {
   "baffle": {
@@ -86,7 +86,7 @@
    "onset_aest": "2026-12-31 22:57",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.7
+   "day": 1.8
   },
   "caboolture-river": {
    "gauge": "540357",
@@ -116,7 +116,7 @@
    "onset_aest": "2026-12-22 23:00",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 10.7
+   "day": 10.8
   },
   "freshwater-creek": {
    "gauge": "540658",
@@ -131,7 +131,7 @@
    "onset_aest": "2026-12-31 23:09",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.7
+   "day": 1.8
   },
   "kedron-brook": {
    "gauge": "540478",
@@ -146,7 +146,7 @@
    "onset_aest": "2026-12-31 22:54",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 1.7
+   "day": 1.8
   },
   "kolan-river": {
    "gauge": "539205",
@@ -172,7 +172,7 @@
    "onset_aest": "2026-12-21 08:36",
    "peak_at_record_start": false,
    "phase": "runoff",
-   "day": 12.3
+   "day": 12.4
   },
   "mary-river": {
    "gauge": "540686",
